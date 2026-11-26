@@ -1,34 +1,24 @@
 #pragma once
 
 #include "Config.h"
-
-#ifdef USE_PARALLEL_LCD
 #include <LiquidCrystal.h>
-#endif
 
 class DisplayController {
 public:
   DisplayController();
 
   void begin();
-  void showSplash();
+  void showInitSummary(bool keypadOk, size_t onlinePwmDrivers);
   void showStatus(const char* line1, const char* line2);
-  void showAmmo(const char* ammoName);
-  void showKeypadEvent(bool pressed, uint8_t row, uint8_t col);
+  void showKeypadEvent(bool pressed, uint8_t btnNum, uint8_t row, uint8_t col,
+                       uint8_t pcaAddr, uint8_t pcaLed, uint8_t globalCh);
+  void showLedChase(uint8_t pcaAddr, uint8_t localCh, uint8_t globalCh);
+  void runSelfTest();
   void clear();
 
-  bool isEnabled() const {
-#ifdef USE_PARALLEL_LCD
-    return true;
-#else
-    return false;
-#endif
-  }
-
 private:
-#ifdef USE_PARALLEL_LCD
   LiquidCrystal _lcd;
-#endif
+  void writeLine(uint8_t row, const char* text);
 };
 
 extern DisplayController displayCtrl;
