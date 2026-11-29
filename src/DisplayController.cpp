@@ -1,3 +1,7 @@
+/**
+ * @file DisplayController.cpp
+ * @brief Implementation (or no-op stubs) of the optional parallel 1602 LCD controller.
+ */
 #include "DisplayController.h"
 #include "Console.h"
 

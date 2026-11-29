@@ -1,0 +1,6 @@
+<map id="Console::pollCommands" name="Console::pollCommands">
+<area shape="rect" id="Node000001" title="Non&#45;blocking serial command receiver; call once per loop() iteration." alt="" coords="105,29,269,56"/>
+<area shape="rect" id="Node000002" href="$group__app.html#gafe461d27b9c48d5921c00d521181f12f" title="Non&#45;blocking Arduino main scheduler loop." alt="" coords="12,29,57,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,45,57,45,57,40,89,40"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="61,18,52,11,34,8,18,10,10,15,9,21,13,29,9,31,3,22,6,12,17,5,34,3,54,6,64,13"/>
+</map>

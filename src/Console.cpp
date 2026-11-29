@@ -1,3 +1,8 @@
+/**
+ * @file Console.cpp
+ * @brief Implementation of the ANSI-colored Serial1 logger, I2C bus scanner,
+ *        and non-blocking interactive Gunner Console CLI.
+ */
 #include "Console.h"
 #include "LedController.h"
 #include "InputManager.h"
@@ -5,8 +10,8 @@
 #include <Wire.h>
 #include <string.h>
 
-static char s_cmdBuffer[64];
-static size_t s_cmdLen = 0;
+static char s_cmdBuffer[64];  ///< Line-editing receive buffer for Serial1 CLI
+static size_t s_cmdLen = 0;   ///< Current length of buffered CLI command
 
 void Console::init(uint32_t baud) {
   DEBUG_SERIAL.begin(baud);
@@ -112,6 +117,7 @@ void Console::printBanner() {
   printlnColor(CLR_CYAN,  "============================================================\r\n");
 }
 
+/** @brief Scan 7-bit I2C addresses `0x01..0x7E` on `Wire` and print recognized Gunner ICs. */
 static void runI2CScan() {
   Console::printlnColor(CLR_CYAN, "\r\n--- I2C Bus Scan (0x01 - 0x7E) ---");
   uint8_t count = 0;

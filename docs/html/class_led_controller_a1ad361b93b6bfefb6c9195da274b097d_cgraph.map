@@ -1,0 +1,5 @@
+<map id="LedController::startBlink" name="LedController::startBlink">
+<area shape="rect" id="Node000001" title="Trigger a non&#45;blocking multi&#45;flash blink across all 48 LED channels." alt="" coords="5,5,167,32"/>
+<area shape="rect" id="Node000002" href="$class_led_controller.html#ab60ad991a8fb87f5744a32528843c16a" title="Write a uniform PWM duty to all 48 hardware channels directly." alt="" coords="215,5,354,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="167,16,199,16,199,21,167,21"/>
+</map>

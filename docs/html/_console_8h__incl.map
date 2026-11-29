@@ -1,0 +1,9 @@
+<map id="include/Console.h" name="include/Console.h">
+<area shape="rect" id="Node000001" title="ANSI&#45;colored Serial1 logger and interactive Gunner Console CLI." alt="" coords="27,5,153,32"/>
+<area shape="rect" id="Node000002" href="$_config_8h.html" title="Hardware pinout, I2C peripheral addresses, debounce timings, and optional LCD configuration for the F..." alt="" coords="8,80,79,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="84,34,62,68,57,66,80,31"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="103,80,171,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="101,31,123,66,118,68,96,34"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,155,82,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="46,107,46,139,41,139,41,107"/>
+</map>

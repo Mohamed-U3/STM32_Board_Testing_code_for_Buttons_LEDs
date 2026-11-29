@@ -1,0 +1,18 @@
+<map id="InputManager::update" name="InputManager::update">
+<area shape="rect" id="Node000001" title="Non&#45;blocking input scanner and debouncer; call once per loop() iteration." alt="" coords="5,132,153,159"/>
+<area shape="rect" id="Node000002" href="$class_console.html#a0818b8e7dbb3f16f42b99bc738a82cb8" title="Print a cyan [INFO] log message." alt="" coords="267,5,366,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,130,135,86,166,62,200,42,251,24,253,30,202,46,169,66,139,90,94,133"/>
+<area shape="rect" id="Node000003" href="$class_console.html#a907225ac5bb284affd29b340224cab76" title="printf&#45;style formatted output wrapped in an ANSI color sequence." alt="" coords="248,56,385,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="108,129,200,92,232,83,233,88,202,97,110,134"/>
+<area shape="rect" id="Node000004" href="$class_input_manager.html#a4cf17169b29867dc00f80f2246c66d98" title="Sample the 5 rotary pins and return the active detent index (0..4) or &#45;1." alt="" coords="201,107,432,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="153,135,185,131,186,137,154,140"/>
+<area shape="rect" id="Node000005" href="$class_led_controller.html#a4ac9637acdff8d636b721bb81a70bb2b" title="Enable or disable Lamp Test (BIT) mode (forces all 48 LEDs ON; restores _savedChannelLevels when deac..." alt="" coords="226,157,407,184"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="154,151,210,157,210,162,153,156"/>
+<area shape="rect" id="Node000007" href="$class_led_controller.html#a1ad361b93b6bfefb6c9195da274b097d" title="Trigger a non&#45;blocking multi&#45;flash blink across all 48 LED channels." alt="" coords="236,208,397,235"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="110,157,202,193,229,201,227,206,200,199,108,162"/>
+<area shape="rect" id="Node000008" href="$class_console.html#a6820c52464d378b24c732d0764df4421" title="Print a yellow [WARN] log message." alt="" coords="264,259,369,285"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="94,157,139,201,169,224,202,244,249,260,248,265,200,249,166,229,135,205,91,161"/>
+<area shape="rect" id="Node000006" href="$class_led_controller.html#ab60ad991a8fb87f5744a32528843c16a" title="Write a uniform PWM duty to all 48 hardware channels directly." alt="" coords="480,183,619,209"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="408,178,465,184,464,189,407,183"/>
+<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="397,210,464,203,465,208,397,215"/>
+</map>

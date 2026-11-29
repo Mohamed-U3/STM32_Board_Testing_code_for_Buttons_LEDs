@@ -1,0 +1,30 @@
+<map id="Console::printfColor" name="Console::printfColor">
+<area shape="rect" id="Node000001" title="printf&#45;style formatted output wrapped in an ANSI color sequence." alt="" coords="831,144,969,171"/>
+<area shape="rect" id="Node000002" href="$class_input_manager.html#a5c54a7999052c42ae1288cab2dfa12c1" title="Probe all 20 switches with INPUT_PULLUP / INPUT_PULLDOWN to detect external pull resistors,..." alt="" coords="545,119,783,146"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="816,151,784,148,784,143,817,146"/>
+<area shape="rect" id="Node000003" href="$class_console.html#aa6208e311aa770eea678e72e6f35024b" title="Parse and dispatch a completed CLI command string." alt="" coords="322,95,497,122"/>
+<area shape="poly" id="edge8_Node000001_Node000003" title=" " alt="" coords="882,133,842,80,814,54,782,35,719,13,666,9,612,18,546,35,512,47,480,63,430,97,427,92,477,59,510,42,544,30,611,12,666,4,720,8,785,30,817,50,846,76,886,130"/>
+<area shape="rect" id="Node000007" href="$class_console.html#af9a912d4a33944a79f6ccdfd669dd594" title="Clear the serial terminal and print the FCS Gunner Console startup banner." alt="" coords="593,170,736,196"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="817,169,737,178,736,173,816,164"/>
+<area shape="rect" id="Node000008" href="$_console_8cpp.html#ad12377eb481f444f583bdc71f52163c6" title="Scan 7&#45;bit I2C addresses 0x01..0x7E on Wire and print recognized Gunner ICs." alt="" coords="619,68,709,95"/>
+<area shape="poly" id="edge12_Node000001_Node000008" title=" " alt="" coords="857,140,783,110,709,92,710,86,784,105,859,135"/>
+<area shape="rect" id="Node000009" href="$class_input_manager.html#a136d6afa55ee74eeda5eb72e78e3ee97" title="Non&#45;blocking input scanner and debouncer; call once per loop() iteration." alt="" coords="336,220,483,247"/>
+<area shape="poly" id="edge15_Node000001_Node000009" title=" " alt="" coords="862,181,825,198,784,211,705,226,624,235,484,239,484,233,624,229,704,221,783,206,823,193,860,176"/>
+<area shape="rect" id="Node000010" href="$class_keypad_controller.html#a37b3122be43876bc3a8178ae785e62ac" title="Poll the TCA8418 event FIFO and process the next press/release event if present." alt="" coords="105,271,274,298"/>
+<area shape="poly" id="edge17_Node000001_Node000010" title=" " alt="" coords="876,184,835,216,784,243,717,263,648,279,578,289,508,295,379,299,274,295,274,289,379,293,508,290,577,284,647,273,716,258,782,238,832,211,872,180"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="529,122,497,119,498,114,530,117"/>
+<area shape="rect" id="Node000006" href="$group__app.html#ga4fc01d736fe50cf5b977f755b675f11d" title="Arduino startup entry point." alt="" coords="383,170,436,196"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="579,152,437,181,436,175,578,147"/>
+<area shape="rect" id="Node000004" href="$class_console.html#a7d259586eb61a69c0f8d443e5008940a" title="Non&#45;blocking serial command receiver; call once per loop() iteration." alt="" coords="107,132,272,159"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="313,127,273,134,272,129,312,122"/>
+<area shape="rect" id="Node000005" href="$group__app.html#gafe461d27b9c48d5921c00d521181f12f" title="Non&#45;blocking Arduino main scheduler loop." alt="" coords="12,220,57,247"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="152,170,59,224,56,219,150,165"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="61,209,53,202,35,199,18,201,10,206,9,212,14,220,9,223,3,213,6,203,17,196,35,194,56,197,65,205"/>
+<area shape="poly" id="edge7_Node000006_Node000006" title=" " alt="" coords="446,164,448,158,443,154,430,150,409,148,384,151,372,157,372,163,384,172,381,176,367,165,368,154,382,146,409,143,431,145,446,149,453,157,451,165"/>
+<area shape="poly" id="edge10_Node000007_Node000003" title=" " alt="" coords="577,170,544,160,520,148,496,136,463,125,465,120,498,131,522,144,546,155,578,165"/>
+<area shape="poly" id="edge11_Node000007_Node000006" title=" " alt="" coords="577,186,437,186,437,180,577,180"/>
+<area shape="poly" id="edge13_Node000008_Node000003" title=" " alt="" coords="604,91,498,102,497,97,604,85"/>
+<area shape="poly" id="edge14_Node000008_Node000008" title=" " alt="" coords="705,56,691,50,664,47,639,49,626,54,623,59,629,66,625,70,617,60,622,50,638,44,664,42,693,44,708,51"/>
+<area shape="poly" id="edge16_Node000009_Node000005" title=" " alt="" coords="320,236,58,236,58,231,320,231"/>
+<area shape="poly" id="edge18_Node000010_Node000005" title=" " alt="" coords="131,268,57,243,59,238,133,263"/>
+</map>

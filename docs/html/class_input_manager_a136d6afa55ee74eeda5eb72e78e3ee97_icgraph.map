@@ -1,0 +1,6 @@
+<map id="InputManager::update" name="InputManager::update">
+<area shape="rect" id="Node000001" title="Non&#45;blocking input scanner and debouncer; call once per loop() iteration." alt="" coords="103,29,251,56"/>
+<area shape="rect" id="Node000002" href="$group__app.html#gafe461d27b9c48d5921c00d521181f12f" title="Non&#45;blocking Arduino main scheduler loop." alt="" coords="10,29,55,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="88,45,56,45,56,40,88,40"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="57,16,48,10,33,8,18,10,10,14,8,20,12,28,7,30,3,21,6,11,16,5,33,3,50,5,60,12"/>
+</map>

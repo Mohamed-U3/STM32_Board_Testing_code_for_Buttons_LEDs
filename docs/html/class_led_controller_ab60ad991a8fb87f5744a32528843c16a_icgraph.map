@@ -1,0 +1,34 @@
+<map id="LedController::setAll" name="LedController::setAll">
+<area shape="rect" id="Node000001" title="Write a uniform PWM duty to all 48 hardware channels directly." alt="" coords="770,109,909,136"/>
+<area shape="rect" id="Node000002" href="$class_led_controller.html#a192492fac7690edce9b83c501becce40" title="Drive all 48 PCA9685 channels to 0% OFF (0)." alt="" coords="563,211,700,237"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="810,148,770,175,723,201,692,212,690,207,721,196,767,171,807,143"/>
+<area shape="rect" id="Node000008" href="$class_led_controller.html#aeabbd6a4d30cd1f7fd37ede589443f32" title="Drive all 48 PCA9685 channels to 100% ON (4095)." alt="" coords="563,160,700,187"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="768,143,690,162,689,157,766,138"/>
+<area shape="rect" id="Node000009" href="$class_led_controller.html#a4ac9637acdff8d636b721bb81a70bb2b" title="Enable or disable Lamp Test (BIT) mode (forces all 48 LEDs ON; restores _savedChannelLevels when deac..." alt="" coords="541,59,722,85"/>
+<area shape="poly" id="edge11_Node000001_Node000009" title=" " alt="" coords="766,108,689,88,690,83,768,102"/>
+<area shape="rect" id="Node000011" href="$class_led_controller.html#a1ad361b93b6bfefb6c9195da274b097d" title="Trigger a non&#45;blocking multi&#45;flash blink across all 48 LED channels." alt="" coords="551,109,712,136"/>
+<area shape="poly" id="edge15_Node000001_Node000011" title=" " alt="" coords="755,125,713,125,713,120,755,120"/>
+<area shape="rect" id="Node000012" href="$class_led_controller.html#ade949ad70ebac663575722ddd1fc5cf1" title="Advance the non&#45;blocking blink animation state machine; call once per loop()." alt="" coords="115,8,260,35"/>
+<area shape="poly" id="edge19_Node000001_Node000012" title=" " alt="" coords="810,101,770,72,721,49,660,33,597,21,471,10,354,10,260,16,260,10,354,4,471,4,598,16,662,27,723,44,772,68,813,97"/>
+<area shape="rect" id="Node000003" href="$class_led_controller.html#a0fb42f26680955cdc0edf6ecb600ffff" title="Probe and initialize all 3 PCA9685PW ICs safely with bounded retries." alt="" coords="336,211,474,237"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="548,227,474,227,474,221,548,221"/>
+<area shape="rect" id="Node000005" href="$class_console.html#aa6208e311aa770eea678e72e6f35024b" title="Parse and dispatch a completed CLI command string." alt="" coords="317,160,493,187"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="553,209,467,190,468,185,554,204"/>
+<area shape="rect" id="Node000004" href="$group__app.html#ga4fc01d736fe50cf5b977f755b675f11d" title="Arduino startup entry point." alt="" coords="161,204,214,231"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="321,224,214,221,214,215,321,219"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="213,191,204,185,187,183,172,184,163,189,161,195,165,202,161,205,156,195,159,186,170,179,187,177,206,180,216,186"/>
+<area shape="rect" id="Node000006" href="$class_console.html#a7d259586eb61a69c0f8d443e5008940a" title="Non&#45;blocking serial command receiver; call once per loop() iteration." alt="" coords="105,116,269,143"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="321,159,256,146,257,141,322,154"/>
+<area shape="rect" id="Node000007" href="$group__app.html#gafe461d27b9c48d5921c00d521181f12f" title="Non&#45;blocking Arduino main scheduler loop." alt="" coords="12,59,57,85"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="134,112,56,83,58,78,136,107"/>
+<area shape="poly" id="edge8_Node000007_Node000007" title=" " alt="" coords="61,47,52,40,34,37,18,39,10,44,9,50,13,58,9,61,3,51,6,41,17,34,34,32,54,35,64,43"/>
+<area shape="poly" id="edge10_Node000008_Node000005" title=" " alt="" coords="548,176,493,176,493,171,548,171"/>
+<area shape="poly" id="edge12_Node000009_Node000005" title=" " alt="" coords="560,93,542,100,479,131,428,162,426,157,476,126,540,95,558,88"/>
+<area shape="rect" id="Node000010" href="$class_input_manager.html#a136d6afa55ee74eeda5eb72e78e3ee97" title="Non&#45;blocking input scanner and debouncer; call once per loop() iteration." alt="" coords="331,59,479,85"/>
+<area shape="poly" id="edge13_Node000009_Node000010" title=" " alt="" coords="525,75,479,75,479,69,525,69"/>
+<area shape="poly" id="edge14_Node000010_Node000007" title=" " alt="" coords="316,75,57,75,57,69,316,69"/>
+<area shape="poly" id="edge17_Node000011_Node000004" title=" " alt="" coords="536,123,430,129,373,137,318,150,257,176,209,206,207,201,255,172,317,145,372,132,429,124,535,117"/>
+<area shape="poly" id="edge16_Node000011_Node000005" title=" " alt="" coords="554,142,468,162,467,157,553,137"/>
+<area shape="poly" id="edge18_Node000011_Node000010" title=" " alt="" coords="553,108,467,88,468,83,554,103"/>
+<area shape="poly" id="edge20_Node000012_Node000007" title=" " alt="" coords="131,43,58,67,57,62,129,37"/>
+</map>

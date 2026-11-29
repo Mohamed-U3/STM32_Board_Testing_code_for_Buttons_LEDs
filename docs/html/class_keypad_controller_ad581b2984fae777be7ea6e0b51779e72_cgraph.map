@@ -1,0 +1,9 @@
+<map id="KeypadController::begin" name="KeypadController::begin">
+<area shape="rect" id="Node000001" title="Probe I2C_ADDR_TCA8418 (0x34), configure the 8x5 matrix, and flush the FIFO." alt="" coords="5,56,166,83"/>
+<area shape="rect" id="Node000002" href="$class_console.html#a5ffff56cdfffcc93788f18fa91cc6675" title="Print a red [ERR] log message." alt="" coords="225,5,328,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="138,53,210,33,211,39,140,58"/>
+<area shape="rect" id="Node000003" href="$class_console.html#a8053fb0fe799768b5c08629ee95bf3da" title="Print a green [OK] log message." alt="" coords="214,56,340,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="166,67,198,67,198,72,166,72"/>
+<area shape="rect" id="Node000004" href="$class_console.html#a6820c52464d378b24c732d0764df4421" title="Print a yellow [WARN] log message." alt="" coords="224,107,330,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="140,81,210,100,208,105,138,86"/>
+</map>

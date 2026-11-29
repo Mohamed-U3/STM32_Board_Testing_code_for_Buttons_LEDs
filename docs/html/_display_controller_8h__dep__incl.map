@@ -1,0 +1,9 @@
+<map id="include/DisplayController.h" name="include/DisplayController.h">
+<area shape="rect" id="Node000001" title="Optional parallel 16x2 HD44780 LCD wrapper for the Gunner Console." alt="" coords="193,5,370,32"/>
+<area shape="rect" id="Node000002" href="$_display_controller_8cpp.html" title="Implementation (or no&#45;op stubs) of the optional parallel 1602 LCD controller." alt="" coords="5,80,174,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="235,40,124,82,122,77,233,35"/>
+<area shape="rect" id="Node000003" href="$_keypad_controller_8cpp.html" title="Implementation of the TCA8418 8x5 I2C matrix keypad driver wrapper." alt="" coords="197,80,366,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="284,48,284,80,279,80,279,48"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html" title="Application entry points (setup() and loop()) for the FCS Gunner Console STM32F103 Blue Pill firmware..." alt="" coords="389,80,486,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="323,36,411,77,409,82,321,41"/>
+</map>

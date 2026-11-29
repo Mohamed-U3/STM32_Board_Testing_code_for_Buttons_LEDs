@@ -1,9 +1,15 @@
+/**
+ * @file InputManager.cpp
+ * @brief Implementation of GPIO switch debouncing, pull-resistor auto-diagnosis,
+ *        AFIO JTAG pin remapping, and 5-position rotary ammunition selection.
+ */
 #include "InputManager.h"
 #include "Console.h"
 #include "LedController.h"
 
 InputManager inputMgr;
 
+/// Table of all 20 direct GPIO pushbuttons, toggle switches, and external grip switches
 static ButtonInput s_buttons[] = {
   // Left Wing Buttons (Sight video adjustments)
   { PIN_CONTRAST_P,   "PB13", "BTN 1",  "Left Wing",      "CONTRAST_P",    HIGH, HIGH, HIGH, 0 },
@@ -36,6 +42,7 @@ static ButtonInput s_buttons[] = {
   { PIN_ENCODER_SW,   "PA0",  "SW_2IN", "External Grip",  "Encoder_pin",   HIGH, HIGH, HIGH, 0 }
 };
 
+/// Table of the 5 rotary ammunition selector contacts (`RW 1..RW 5`)
 static const RotaryPosition s_rotaryPins[] = {
   { PIN_ROTARY_COAX,     "PB12", "RW 1", "COAXIAL_GUN"   },
   { PIN_ROTARY_HEP,      "PB4",  "RW 2", "HEP"           },
@@ -44,7 +51,9 @@ static const RotaryPosition s_rotaryPins[] = {
   { PIN_ROTARY_HIGH_EXP, "PB9",  "RW 5", "HIGH_EXPOSURE" }
 };
 
+/// Number of entries in `s_buttons` (`20`)
 constexpr size_t NUM_BUTTONS = sizeof(s_buttons) / sizeof(s_buttons[0]);
+/// Number of entries in `s_rotaryPins` (`5`)
 constexpr size_t NUM_ROTARY_POS = sizeof(s_rotaryPins) / sizeof(s_rotaryPins[0]);
 
 InputManager::InputManager()

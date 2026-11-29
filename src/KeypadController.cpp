@@ -1,3 +1,7 @@
+/**
+ * @file KeypadController.cpp
+ * @brief Implementation of the TCA8418 8x5 I2C matrix keypad driver wrapper.
+ */
 #include "KeypadController.h"
 #include "Console.h"
 #include "LedController.h"

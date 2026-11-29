@@ -1,0 +1,173 @@
+/**
+ * @page architecture Architecture & System Diagrams
+ *
+ * This page visualizes the hardware interconnections, GPIO pull-resistor
+ * diagnostics & debounce pipeline, TCA8418/PCA9685 control flow, and
+ * non-blocking firmware scheduler for the **FCS Gunner Console (V2.1)**
+ * (`Gunner_test` branch).
+ *
+ * ---
+ *
+ * @section arch_hw Gunner Hardware Architecture & Pin Topology
+ *
+ * @dot
+ * digraph GunnerHardware {
+ *   rankdir=LR;
+ *   graph [fontname="Helvetica", fontsize=11, bgcolor="transparent", pad=0.25, nodesep=0.35, ranksep=0.7];
+ *   node  [fontname="Helvetica", fontsize=10, shape=box, style="rounded,filled", color="#334155", penwidth=1.4];
+ *   edge  [fontname="Helvetica", fontsize=9, color="#475569"];
+ *
+ *   subgraph cluster_inputs {
+ *     label="Direct STM32 GPIO Inputs (25 Pins)";
+ *     style="dashed,rounded";
+ *     color="#15803d";
+ *     fontcolor="#166534";
+ *
+ *     lw   [label="Left Wing Controls (8)\nPB13, PB14, PB15, PA8\nPA11/PA12 (USB), PA15/PB3 (JTAG)", fillcolor="#dcfce7"];
+ *     cam  [label="Camera Focus (3)\nPB11, PB10, PB1", fillcolor="#dcfce7"];
+ *     cbt  [label="General & Toggles (7)\nPA6 (BATTLE_RANGE), PA7 (LAMP_TEST)\nPB0, PA5, PA4, PA3, PA2", fillcolor="#dcfce7"];
+ *     grip [label="External Grip (2)\nPA1 (LASER_FIRE), PA0 (ENCODER)", fillcolor="#dcfce7"];
+ *     rot  [label="5-Pos Rotary Ammo Selector\nPB12 (COAX), PB4 (HEP/JTAG)\nPB5 (SABOT), PB8 (HEAT), PB9 (HI_EXP)", fillcolor="#fef9c3", color="#a16207"];
+ *   }
+ *
+ *   mcu [label="STM32F103C8T6\n(Blue Pill @ 72 MHz)\n\nAFIO NOJTAG: PA15, PB3, PB4 freed\nPA9/PA10: Serial1 (9600)\nPB6/PB7 : I2C1 (100 kHz)\nPC13    : Heartbeat LED", fillcolor="#dbeafe", color="#1d4ed8", penwidth=2];
+ *
+ *   uart [label="USB-TTL Adapter\nSerial1 CLI (9600 8N1)\nANSI Colors + Diagnostics", fillcolor="#f1f5f9"];
+ *   hb   [label="Onboard LED (PC13)\n1 Hz Active-LOW Heartbeat", fillcolor="#fef9c3", color="#a16207"];
+ *
+ *   subgraph cluster_i2c {
+ *     label="I2C1 Bus — Standard Mode 100 kHz (PB6 SCL / PB7 SDA)";
+ *     style="dashed,rounded";
+ *     color="#0284c7";
+ *     fontcolor="#0369a1";
+ *
+ *     tca  [label="TCA8418 (0x34)\n8x5 Matrix Keypad\nHardware Event FIFO", fillcolor="#fae8ff", color="#7e22ce"];
+ *     pca1 [label="PCA9685PW #1 (0x40)\nCH 00-15 @ 1 kHz", fillcolor="#ffedd5", color="#c2410c"];
+ *     pca2 [label="PCA9685PW #2 (0x41)\nCH 16-31 @ 1 kHz", fillcolor="#ffedd5", color="#c2410c"];
+ *     pca3 [label="PCA9685PW #3 (0x42)\nCH 32-47 @ 1 kHz", fillcolor="#ffedd5", color="#c2410c"];
+ *     lcd  [label="Optional LCD\nPCF8574 (0x27) or\nParallel PA1-PA7 (disabled)", fillcolor="#f8fafc", style="rounded,dashed,filled"];
+ *   }
+ *
+ *   lw   -> mcu;
+ *   cam  -> mcu;
+ *   cbt  -> mcu;
+ *   grip -> mcu;
+ *   rot  -> mcu;
+ *
+ *   mcu  -> uart [dir=both, label="PA9 / PA10"];
+ *   mcu  -> hb   [label="PC13"];
+ *   mcu  -> tca  [dir=both, label="0x34"];
+ *   mcu  -> pca1 [label="0x40"];
+ *   mcu  -> pca2 [label="0x41"];
+ *   mcu  -> pca3 [label="0x42"];
+ *   mcu  -> lcd  [style="dashed", label="optional"];
+ * }
+ * @enddot
+ *
+ * ---
+ *
+ * @section arch_input GPIO Pull-Resistor Auto-Diagnosis & Input Pipeline
+ *
+ * @dot
+ * digraph InputPipeline {
+ *   rankdir=TB;
+ *   graph [fontname="Helvetica", fontsize=11, bgcolor="transparent", pad=0.2, ranksep=0.45];
+ *   node  [fontname="Helvetica", fontsize=10, shape=box, style="rounded,filled", color="#334155"];
+ *   edge  [fontname="Helvetica", fontsize=9, color="#475569"];
+ *
+ *   jtag [label="InputManager::remapJtagPins()\n__HAL_AFIO_REMAP_SWJ_NOJTAG()\nFrees PA15 (COLOR), PB3 (AUTO), PB4 (HEP)", fillcolor="#dbeafe", color="#1d4ed8"];
+ *   diag [label="InputManager::diagnosePullResistors()\nProbe each of 20 pins: INPUT_PULLUP vs INPUT_PULLDOWN\n- Both HIGH -> EXT PULL-UP (Idle HIGH)\n- Both LOW  -> EXT PULL-DOWN (Idle LOW)\n- Differ    -> FLOATING -> Enable Internal INPUT_PULLUP", fillcolor="#fef9c3", color="#a16207"];
+ *   poll [label="InputManager::update()\nPoll 20 Switches (30 ms debounce)\nPoll 5-Pos Rotary Ammo Switch (35 ms debounce)", fillcolor="#dcfce7", color="#15803d"];
+ *
+ *   lamp [label="PIN_LAMP_TEST (PA7)\nPress -> ledCtrl.setLampTest(true)\nRelease -> ledCtrl.setLampTest(false)", fillcolor="#fee2e2", color="#b91c1c"];
+ *   swfb [label="Other 19 Switches\nConsole [PRESSED]/[RELEASED]\nledCtrl.startBlink(1, 60, 60)", fillcolor="#ffedd5", color="#c2410c"];
+ *   rotfb [label="Rotary Ammo Detent Change\nConsole [ROTARY] COAX/HEP/SABOT/HEAT/HI_EXP\nledCtrl.startBlink(2, 80, 80)", fillcolor="#e0e7ff", color="#3730a3"];
+ *
+ *   jtag -> diag;
+ *   diag -> poll;
+ *   poll -> lamp  [label="PA7 edge"];
+ *   poll -> swfb  [label="other switch edge"];
+ *   poll -> rotfb [label="new valid detent 0..4"];
+ * }
+ * @enddot
+ *
+ * ---
+ *
+ * @section arch_led_kp TCA8418 Keypad & LedController Control Flow
+ *
+ * @dot
+ * digraph KeypadLedFlow {
+ *   rankdir=LR;
+ *   graph [fontname="Helvetica", fontsize=11, bgcolor="transparent", pad=0.25, ranksep=0.6];
+ *   node  [fontname="Helvetica", fontsize=10, shape=box, style="rounded,filled", color="#334155"];
+ *   edge  [fontname="Helvetica", fontsize=9, color="#475569"];
+ *
+ *   tca   [label="TCA8418 FIFO (0x34)\ngetEvent() -> bit 7 = press\nbits 6:0 = 1-based key ID", fillcolor="#fae8ff", color="#7e22ce"];
+ *   kp    [label="KeypadController::update()\nrow = (key-1) / 5\ncol = (key-1) % 5\nledChannel = row * 5 + col", fillcolor="#f3e8ff"];
+ *   disp  [label="DisplayController\nshowKeypadEvent()\n(no-op if LCD disabled)", fillcolor="#f1f5f9"];
+ *
+ *   subgraph cluster_led {
+ *     label="LedController (48 Channels across 0x40, 0x41, 0x42)";
+ *     style="rounded";
+ *     color="#c2410c";
+ *     fontcolor="#9a3412";
+ *
+ *     normal [label="NORMAL OUTPUTS\n_savedChannelLevels[0..47]\nsetChannel(ch, 4095 / 0)", fillcolor="#dcfce7", color="#15803d"];
+ *     blink  [label="NON-BLOCKING BLINK\nstartBlink(flashes, onMs, offMs)\nsetAll(4095 / 0)", fillcolor="#dbeafe", color="#1d4ed8"];
+ *     ltest  [label="LAMP TEST (BIT)\nsetLampTest(true)\nAll 48 channels locked ON", fillcolor="#fee2e2", color="#b91c1c"];
+ *
+ *     normal -> blink  [label="POST / switch / CLI"];
+ *     blink  -> normal [label="flashes == 0"];
+ *     blink  -> ltest  [label="if _lampTestActive"];
+ *     normal -> ltest  [label="PA7 or 'lamp'"];
+ *     ltest  -> normal [label="release -> restore\n_savedChannelLevels"];
+ *   }
+ *
+ *   tca -> kp;
+ *   kp  -> disp;
+ *   kp  -> normal [label="setChannel(ledChannel)"];
+ * }
+ * @enddot
+ *
+ * ---
+ *
+ * @section arch_runtime Firmware Boot & Non-Blocking Scheduler Flow
+ *
+ * @dot
+ * digraph GunnerRuntimeFlow {
+ *   rankdir=TB;
+ *   graph [fontname="Helvetica", fontsize=11, bgcolor="transparent", pad=0.2, ranksep=0.4];
+ *   node  [fontname="Helvetica", fontsize=10, shape=box, style="rounded,filled", color="#334155"];
+ *   edge  [fontname="Helvetica", fontsize=9, color="#475569"];
+ *
+ *   subgraph cluster_setup {
+ *     label="setup() — Boot Initialization";
+ *     style="rounded";
+ *     color="#1d4ed8";
+ *     fontcolor="#1e40af";
+ *     s1 [label="1. Init PC13 LED & Serial1 (9600 baud) + Gunner V2.1 Banner", fillcolor="#eff6ff"];
+ *     s2 [label="2. Wire.begin() on PB6 (SCL) / PB7 (SDA)", fillcolor="#eff6ff"];
+ *     s3 [label="3. ledCtrl.begin() + inputMgr.begin() + keypadCtrl.begin() + displayCtrl.begin()", fillcolor="#eff6ff"];
+ *     s4 [label="4. inputMgr.diagnosePullResistors() -> Print GPIO & Rotary Report", fillcolor="#eff6ff"];
+ *     s5 [label="5. POST Flash: ledCtrl.startBlink(2, 100, 100)", fillcolor="#eff6ff"];
+ *     s1 -> s2 -> s3 -> s4 -> s5;
+ *   }
+ *
+ *   subgraph cluster_loop {
+ *     label="loop() — Non-Blocking Cooperative Scheduler";
+ *     style="rounded";
+ *     color="#15803d";
+ *     fontcolor="#166534";
+ *     l1 [label="Console::pollCommands()\nInteractive Serial1 CLI", fillcolor="#f0fdf4"];
+ *     l2 [label="inputMgr.update()\n20 GPIO Switches + 5-Pos Rotary Ammo Selector", fillcolor="#f0fdf4"];
+ *     l3 [label="keypadCtrl.update()\nTCA8418 8x5 Matrix FIFO Polling", fillcolor="#f0fdf4"];
+ *     l4 [label="ledCtrl.update()\nNon-Blocking Blink State Machine", fillcolor="#f0fdf4"];
+ *     l5 [label="PC13 Heartbeat Toggle (500 ms -> 1 Hz)", fillcolor="#f0fdf4"];
+ *     l1 -> l2 -> l3 -> l4 -> l5;
+ *     l5 -> l1 [label="repeat", style="dashed"];
+ *   }
+ *
+ *   s5 -> l1 [label="enter loop()"];
+ * }
+ * @enddot
+ */

@@ -1,0 +1,9 @@
+<map id="KeypadController::update" name="KeypadController::update">
+<area shape="rect" id="Node000001" title="Poll the TCA8418 event FIFO and process the next press/release event if present." alt="" coords="5,56,174,83"/>
+<area shape="rect" id="Node000002" href="$class_console.html#a907225ac5bb284affd29b340224cab76" title="printf&#45;style formatted output wrapped in an ANSI color sequence." alt="" coords="272,5,410,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="159,53,256,33,257,38,160,58"/>
+<area shape="rect" id="Node000003" href="$class_led_controller.html#ac3fa467cc2b98f51b301727b09db7bb8" title="Set one global channel (0..47) and store its duty in _savedChannelLevels." alt="" coords="255,56,427,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="174,67,239,67,239,72,174,72"/>
+<area shape="rect" id="Node000004" href="$class_display_controller.html#aeb0dc05be5a7388ae65f398f005248a3" title="Display a TCA8418 keypad press/release event on row 1." alt="" coords="222,107,460,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="160,81,257,100,256,106,159,86"/>
+</map>

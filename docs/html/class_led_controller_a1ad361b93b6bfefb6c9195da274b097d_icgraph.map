@@ -1,0 +1,16 @@
+<map id="LedController::startBlink" name="LedController::startBlink">
+<area shape="rect" id="Node000001" title="Trigger a non&#45;blocking multi&#45;flash blink across all 48 LED channels." alt="" coords="541,80,702,107"/>
+<area shape="rect" id="Node000002" href="$class_console.html#aa6208e311aa770eea678e72e6f35024b" title="Parse and dispatch a completed CLI command string." alt="" coords="317,5,493,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="571,76,492,47,456,35,457,30,494,41,573,71"/>
+<area shape="rect" id="Node000005" href="$group__app.html#ga4fc01d736fe50cf5b977f755b675f11d" title="Arduino startup entry point." alt="" coords="378,80,432,107"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="525,96,432,96,432,91,525,91"/>
+<area shape="rect" id="Node000006" href="$class_input_manager.html#a136d6afa55ee74eeda5eb72e78e3ee97" title="Non&#45;blocking input scanner and debouncer; call once per loop() iteration." alt="" coords="114,93,261,120"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="548,113,493,121,432,125,370,125,261,118,261,112,371,119,432,120,492,116,548,108"/>
+<area shape="rect" id="Node000003" href="$class_console.html#a7d259586eb61a69c0f8d443e5008940a" title="Non&#45;blocking serial command receiver; call once per loop() iteration." alt="" coords="105,24,269,51"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="302,30,270,33,270,28,302,25"/>
+<area shape="rect" id="Node000004" href="$group__app.html#gafe461d27b9c48d5921c00d521181f12f" title="Non&#45;blocking Arduino main scheduler loop." alt="" coords="12,68,57,95"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="125,58,58,78,57,72,123,53"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="61,56,52,49,34,47,18,49,10,54,9,59,13,67,9,70,3,60,6,50,17,44,34,41,54,44,64,52"/>
+<area shape="poly" id="edge6_Node000005_Node000005" title=" " alt="" coords="441,75,443,69,438,64,425,60,405,59,380,61,369,67,368,73,380,82,376,86,363,76,364,64,379,56,405,53,426,55,441,60,448,67,446,76"/>
+<area shape="poly" id="edge8_Node000006_Node000004" title=" " alt="" coords="98,95,57,88,58,82,99,89"/>
+</map>

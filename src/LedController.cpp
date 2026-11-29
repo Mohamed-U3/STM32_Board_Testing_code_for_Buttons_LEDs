@@ -1,3 +1,8 @@
+/**
+ * @file LedController.cpp
+ * @brief Implementation of multi-chip PCA9685PW PWM LED control, non-blocking
+ *        blinking, and Lamp Test (BIT) overrides for the Gunner Console.
+ */
 #include "LedController.h"
 #include "Console.h"
 #include <Wire.h>

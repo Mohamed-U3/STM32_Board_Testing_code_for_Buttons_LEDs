@@ -1,0 +1,9 @@
+<map id="include/InputManager.h" name="include/InputManager.h">
+<area shape="rect" id="Node000001" title="GPIO switch/toggle manager, 5&#45;position rotary ammunition selector, JTAG pin remapper,..." alt="" coords="141,5,298,32"/>
+<area shape="rect" id="Node000002" href="$_console_8cpp.html" title="Implementation of the ANSI&#45;colored Serial1 logger, I2C bus scanner, and non&#45;blocking interactive Gunn..." alt="" coords="5,80,122,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="180,41,92,82,90,77,178,36"/>
+<area shape="rect" id="Node000003" href="$_input_manager_8cpp.html" title="Implementation of GPIO switch debouncing, pull&#45;resistor auto&#45;diagnosis, AFIO JTAG pin remapping,..." alt="" coords="146,80,293,107"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="222,48,222,80,217,80,217,48"/>
+<area shape="rect" id="Node000004" href="$main_8cpp.html" title="Application entry points (setup() and loop()) for the FCS Gunner Console STM32F103 Blue Pill firmware..." alt="" coords="317,80,413,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="259,37,341,77,338,82,257,42"/>
+</map>

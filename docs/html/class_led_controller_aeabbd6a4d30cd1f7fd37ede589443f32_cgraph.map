@@ -1,0 +1,5 @@
+<map id="LedController::allOn" name="LedController::allOn">
+<area shape="rect" id="Node000001" title="Drive all 48 PCA9685 channels to 100% ON (4095)." alt="" coords="5,5,142,32"/>
+<area shape="rect" id="Node000002" href="$class_led_controller.html#ab60ad991a8fb87f5744a32528843c16a" title="Write a uniform PWM duty to all 48 hardware channels directly." alt="" coords="190,5,329,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="142,16,174,16,174,21,142,21"/>
+</map>

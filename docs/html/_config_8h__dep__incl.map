@@ -1,0 +1,40 @@
+<map id="include/Config.h" name="include/Config.h">
+<area shape="rect" id="Node000001" title="Hardware pinout, I2C peripheral addresses, debounce timings, and optional LCD configuration for the F..." alt="" coords="427,5,542,32"/>
+<area shape="rect" id="Node000002" href="$_console_8h.html" title="ANSI&#45;colored Serial1 logger and interactive Gunner Console CLI." alt="" coords="372,80,498,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="469,47,446,81,441,78,465,44"/>
+<area shape="rect" id="Node000008" href="$main_8cpp.html" title="Application entry points (setup() and loop()) for the FCS Gunner Console STM32F103 Blue Pill firmware..." alt="" coords="487,155,583,181"/>
+<area shape="poly" id="edge26_Node000001_Node000008" title=" " alt="" coords="499,45,512,79,534,153,529,155,507,81,494,47"/>
+<area shape="rect" id="Node000009" href="$_display_controller_8h.html" title="Optional parallel 16x2 HD44780 LCD wrapper for the Gunner Console." alt="" coords="774,80,952,107"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="557,31,797,77,796,82,556,36"/>
+<area shape="rect" id="Node000010" href="$_input_manager_8h.html" title="GPIO switch/toggle manager, 5&#45;position rotary ammunition selector, JTAG pin remapper,..." alt="" coords="13,80,169,107"/>
+<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="412,36,160,82,159,77,411,31"/>
+<area shape="rect" id="Node000011" href="$_keypad_controller_8h.html" title="TCA8418 8x5 I2C keypad matrix controller wrapper for the Gunner Console." alt="" coords="573,80,750,107"/>
+<area shape="poly" id="edge16_Node000001_Node000011" title=" " alt="" coords="530,36,632,77,630,82,528,41"/>
+<area shape="rect" id="Node000012" href="$_led_controller_8h.html" title="Multi&#45;chip PCA9685PW PWM LED controller with non&#45;blocking blink and Lamp Test (BIT) support for the G..." alt="" coords="194,80,348,107"/>
+<area shape="poly" id="edge20_Node000001_Node000012" title=" " alt="" coords="434,40,309,82,308,77,432,35"/>
+<area shape="rect" id="Node000003" href="$_console_8cpp.html" title="Implementation of the ANSI&#45;colored Serial1 logger, I2C bus scanner, and non&#45;blocking interactive Gunn..." alt="" coords="177,155,293,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="387,115,271,157,269,152,385,110"/>
+<area shape="rect" id="Node000004" href="$_display_controller_8cpp.html" title="Implementation (or no&#45;op stubs) of the optional parallel 1602 LCD controller." alt="" coords="799,155,967,181"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="513,105,805,151,804,157,513,110"/>
+<area shape="rect" id="Node000005" href="$_input_manager_8cpp.html" title="Implementation of GPIO switch debouncing, pull&#45;resistor auto&#45;diagnosis, AFIO JTAG pin remapping,..." alt="" coords="5,155,153,181"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="358,113,142,157,141,151,357,108"/>
+<area shape="rect" id="Node000006" href="$_keypad_controller_8cpp.html" title="Implementation of the TCA8418 8x5 I2C matrix keypad driver wrapper." alt="" coords="607,155,775,181"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="495,109,647,151,645,157,493,114"/>
+<area shape="rect" id="Node000007" href="$_led_controller_8cpp.html" title="Implementation of multi&#45;chip PCA9685PW PWM LED control, non&#45;blocking blinking, and Lamp Test (BIT) ov..." alt="" coords="317,155,462,181"/>
+<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="421,122,400,156,395,153,417,119"/>
+<area shape="poly" id="edge7_Node000002_Node000008" title=" " alt="" coords="466,114,519,152,516,156,463,118"/>
+<area shape="poly" id="edge9_Node000009_Node000004" title=" " alt="" coords="873,121,882,154,877,155,868,122"/>
+<area shape="poly" id="edge10_Node000009_Node000006" title=" " alt="" coords="820,115,722,156,720,152,818,111"/>
+<area shape="poly" id="edge11_Node000009_Node000008" title=" " alt="" coords="791,113,584,159,583,153,790,108"/>
+<area shape="poly" id="edge13_Node000010_Node000003" title=" " alt="" coords="131,112,211,152,209,156,129,116"/>
+<area shape="poly" id="edge14_Node000010_Node000005" title=" " alt="" coords="89,123,84,155,78,154,84,122"/>
+<area shape="poly" id="edge15_Node000010_Node000008" title=" " alt="" coords="185,106,475,152,487,154,486,159,475,157,184,111"/>
+<area shape="poly" id="edge17_Node000011_Node000003" title=" " alt="" coords="572,112,306,157,294,159,293,154,305,152,571,107"/>
+<area shape="poly" id="edge18_Node000011_Node000006" title=" " alt="" coords="675,120,688,153,683,155,670,122"/>
+<area shape="poly" id="edge19_Node000011_Node000008" title=" " alt="" coords="628,117,559,156,556,152,625,112"/>
+<area shape="poly" id="edge21_Node000012_Node000003" title=" " alt="" coords="260,122,244,155,239,153,256,119"/>
+<area shape="poly" id="edge22_Node000012_Node000005" title=" " alt="" coords="225,115,114,157,112,152,223,110"/>
+<area shape="poly" id="edge23_Node000012_Node000006" title=" " alt="" coords="360,107,618,151,617,157,359,112"/>
+<area shape="poly" id="edge24_Node000012_Node000007" title=" " alt="" coords="306,113,370,152,367,156,303,117"/>
+<area shape="poly" id="edge25_Node000012_Node000008" title=" " alt="" coords="332,109,489,151,488,157,330,114"/>
+</map>

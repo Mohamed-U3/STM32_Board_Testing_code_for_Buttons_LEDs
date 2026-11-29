@@ -1,0 +1,21 @@
+<map id="LedController::begin" name="LedController::begin">
+<area shape="rect" id="Node000001" title="Probe and initialize all 3 PCA9685PW ICs safely with bounded retries." alt="" coords="5,157,143,184"/>
+<area shape="rect" id="Node000002" href="$class_led_controller.html#a192492fac7690edce9b83c501becce40" title="Drive all 48 PCA9685 channels to 0% OFF (0)." alt="" coords="238,5,374,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="81,155,123,100,153,68,189,42,222,28,224,33,192,46,157,72,127,103,86,159"/>
+<area shape="rect" id="Node000004" href="$class_console.html#a5ffff56cdfffcc93788f18fa91cc6675" title="Print a red [ERR] log message." alt="" coords="255,56,358,83"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="91,155,134,123,190,92,239,77,240,82,192,97,137,128,94,159"/>
+<area shape="rect" id="Node000005" href="$class_led_controller.html#a209d070e04e42b4afee94e5dec4c3921" title="Count how many of the 3 PCA9685PW drivers initialized online." alt="" coords="191,107,422,133"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="138,154,227,135,228,140,139,159"/>
+<area shape="rect" id="Node000006" href="$class_console.html#a0818b8e7dbb3f16f42b99bc738a82cb8" title="Print a cyan [INFO] log message." alt="" coords="257,157,356,184"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="143,168,242,168,242,173,143,173"/>
+<area shape="rect" id="Node000007" href="$class_led_controller.html#a05a365f0b262b01eb7615266469a7721" title="Probe and initialize one PCA9685PW driver with 3 retries." alt="" coords="209,259,404,285"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="96,182,139,210,192,238,230,251,228,256,190,242,136,215,93,187"/>
+<area shape="rect" id="Node000008" href="$class_console.html#a8053fb0fe799768b5c08629ee95bf3da" title="Print a green [OK] log message." alt="" coords="476,220,603,247"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="133,182,191,193,334,213,461,225,461,230,334,218,190,199,132,187"/>
+<area shape="rect" id="Node000009" href="$class_console.html#a6820c52464d378b24c732d0764df4421" title="Print a yellow [WARN] log message." alt="" coords="487,284,592,311"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="85,183,101,209,124,241,155,272,192,295,227,308,263,316,338,322,410,319,472,310,472,315,411,324,338,328,262,321,225,313,189,300,152,276,120,244,96,212,80,186"/>
+<area shape="rect" id="Node000003" href="$class_led_controller.html#ab60ad991a8fb87f5744a32528843c16a" title="Write a uniform PWM duty to all 48 hardware channels directly." alt="" coords="470,5,609,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="375,16,455,16,455,21,375,21"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="391,255,461,244,462,249,391,261"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="404,280,472,287,472,293,404,285"/>
+</map>

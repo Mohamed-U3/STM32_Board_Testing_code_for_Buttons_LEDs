@@ -1,0 +1,18 @@
+<map id="src/LedController.cpp" name="src/LedController.cpp">
+<area shape="rect" id="Node000001" title="Implementation of multi&#45;chip PCA9685PW PWM LED control, non&#45;blocking blinking, and Lamp Test (BIT) ov..." alt="" coords="224,5,370,32"/>
+<area shape="rect" id="Node000002" href="$_led_controller_8h.html" title="Multi&#45;chip PCA9685PW PWM LED controller with non&#45;blocking blink and Lamp Test (BIT) support for the G..." alt="" coords="124,80,233,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="278,35,213,74,211,69,275,30"/>
+<area shape="rect" id="Node000006" href="$_console_8h.html" title="ANSI&#45;colored Serial1 logger and interactive Gunner Console CLI." alt="" coords="257,80,337,107"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="300,33,300,64,294,64,294,33"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="361,80,420,107"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="315,30,364,68,361,73,312,35"/>
+<area shape="rect" id="Node000003" href="$_config_8h.html" title="Hardware pinout, I2C peripheral addresses, debounce timings, and optional LCD configuration for the F..." alt="" coords="215,155,286,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="193,105,229,142,226,145,189,109"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="5,155,192,181"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="166,109,125,146,122,142,163,105"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="212,229,289,256"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="253,182,253,214,248,214,248,182"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="291,109,269,143,264,140,287,106"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="310,155,378,181"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="308,106,330,140,325,143,303,109"/>
+</map>

@@ -1,3 +1,12 @@
+/**
+ * @file main.cpp
+ * @brief Application entry points (`setup()` and `loop()`) for the FCS Gunner
+ *        Console STM32F103 Blue Pill firmware (V2.1).
+ *
+ * @defgroup app Application Entry Point
+ * @brief Boot initialization sequence and non-blocking main scheduler loop.
+ * @{
+ */
 #include <Arduino.h>
 #include <Wire.h>
 #include "Config.h"
@@ -7,9 +16,17 @@
 #include "KeypadController.h"
 #include "DisplayController.h"
 
-static uint32_t s_lastHeartbeatMs = 0;
-static bool s_heartbeatState = false;
+static uint32_t s_lastHeartbeatMs = 0;  ///< Timestamp of last PC13 heartbeat toggle
+static bool s_heartbeatState = false;   ///< Current logical state of onboard heartbeat LED
 
+/**
+ * @brief Arduino startup entry point.
+ *
+ * Initializes `PC13` heartbeat LED, `Serial1` (`9600` baud), `I2C1` (`PB6`/`PB7`),
+ * the 3x `PCA9685PW` LED drivers, `InputManager` (JTAG remap + 20 switches +
+ * 5-pos rotary ammo selector), `TCA8418` keypad, optional LCD, runs the startup
+ * pull-resistor diagnostic report, and triggers a 2-flash POST sequence.
+ */
 void setup() {
   // 1. Initialize Onboard LED
   pinMode(LED_BUILTIN, OUTPUT);
@@ -39,6 +56,13 @@ void setup() {
   Console::success("System initialized. FCS Gunner Console ready.\r\n");
 }
 
+/**
+ * @brief Non-blocking Arduino main scheduler loop.
+ *
+ * Services the `Serial1` CLI, polls the 20 GPIO switches and 5-position rotary
+ * ammunition selector, processes `TCA8418` matrix keypad events, updates
+ * non-blocking `LedController` blinks, and toggles `PC13` at 1 Hz.
+ */
 void loop() {
   uint32_t now = millis();
 
@@ -61,3 +85,4 @@ void loop() {
     digitalWrite(LED_BUILTIN, s_heartbeatState ? LOW : HIGH);
   }
 }
+/** @} */

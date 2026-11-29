@@ -1,0 +1,53 @@
+<map id="Console::pollCommands" name="Console::pollCommands">
+<area shape="rect" id="Node000001" title="Non&#45;blocking serial command receiver; call once per loop() iteration." alt="" coords="5,435,170,461"/>
+<area shape="rect" id="Node000002" href="$class_console.html#aa6208e311aa770eea678e72e6f35024b" title="Parse and dispatch a completed CLI command string." alt="" coords="218,435,393,461"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="170,445,202,445,202,451,170,451"/>
+<area shape="rect" id="Node000003" href="$class_led_controller.html#a192492fac7690edce9b83c501becce40" title="Drive all 48 PCA9685 channels to 0% OFF (0)." alt="" coords="492,157,628,184"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="307,434,321,389,347,326,386,258,411,227,439,200,476,181,478,186,443,205,415,231,390,261,352,328,326,391,313,435"/>
+<area shape="rect" id="Node000005" href="$class_led_controller.html#aeabbd6a4d30cd1f7fd37ede589443f32" title="Drive all 48 PCA9685 channels to 100% ON (4095)." alt="" coords="492,5,628,32"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="304,434,308,364,315,314,326,258,343,200,366,142,398,88,439,42,457,30,476,22,478,27,459,35,443,46,402,91,371,144,348,201,331,259,320,315,313,365,309,434"/>
+<area shape="rect" id="Node000006" href="$class_input_manager.html#a5c54a7999052c42ae1288cab2dfa12c1" title="Probe all 20 switches with INPUT_PULLUP / INPUT_PULLDOWN to detect external pull resistors,..." alt="" coords="441,259,679,285"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="313,433,360,366,397,327,440,295,451,289,454,294,442,300,400,331,364,369,317,436"/>
+<area shape="rect" id="Node000007" href="$class_console.html#a907225ac5bb284affd29b340224cab76" title="printf&#45;style formatted output wrapped in an ANSI color sequence." alt="" coords="756,315,894,341"/>
+<area shape="poly" id="edge18_Node000002_Node000007" title=" " alt="" coords="308,433,323,394,349,340,388,286,412,263,440,244,503,217,531,211,559,210,615,219,681,244,697,256,706,269,715,282,729,295,751,306,748,311,726,300,711,286,702,272,693,259,678,249,613,225,559,215,532,216,505,222,442,249,415,267,392,290,354,343,328,396,313,435"/>
+<area shape="rect" id="Node000008" href="$class_console.html#ad9c8245dd2799e1313c5433181dde68b" title="Print a colored line wrapped in an ANSI color escape sequence." alt="" coords="753,377,897,404"/>
+<area shape="poly" id="edge20_Node000002_Node000008" title=" " alt="" coords="394,443,528,436,679,420,755,405,756,411,680,425,529,441,394,448"/>
+<area shape="rect" id="Node000010" href="$class_input_manager.html#acc5e1f45520cd8d72a65d63cae586c52" title="Return the name of the active ammunition selection." alt="" coords="442,485,678,512"/>
+<area shape="poly" id="edge10_Node000002_Node000010" title=" " alt="" coords="377,459,475,479,474,484,376,465"/>
+<area shape="rect" id="Node000011" href="$class_led_controller.html#a209d070e04e42b4afee94e5dec4c3921" title="Count how many of the 3 PCA9685PW drivers initialized online." alt="" coords="444,536,676,563"/>
+<area shape="poly" id="edge11_Node000002_Node000011" title=" " alt="" coords="328,460,378,491,442,522,464,529,462,534,440,526,376,496,325,464"/>
+<area shape="rect" id="Node000012" href="$class_console.html#a0818b8e7dbb3f16f42b99bc738a82cb8" title="Print a cyan [INFO] log message." alt="" coords="511,587,609,613"/>
+<area shape="poly" id="edge12_Node000002_Node000012" title=" " alt="" coords="319,460,368,515,403,546,442,572,468,583,496,590,495,595,467,588,440,577,400,551,364,519,315,463"/>
+<area shape="rect" id="Node000013" href="$class_led_controller.html#ab2741d0cce9de21b8726a27d9335b834" title="Query whether Lamp Test mode is currently active." alt="" coords="455,637,665,664"/>
+<area shape="poly" id="edge13_Node000002_Node000013" title=" " alt="" coords="315,461,333,494,360,539,397,585,443,623,452,628,449,633,439,628,393,589,356,542,328,497,310,463"/>
+<area shape="rect" id="Node000014" href="$class_keypad_controller.html#a1eaf9ca2d5b69c5f9a2184be66fd47de" title="Check whether the TCA8418 initialized online." alt="" coords="472,688,648,715"/>
+<area shape="poly" id="edge14_Node000002_Node000014" title=" " alt="" coords="313,461,327,504,353,562,391,623,415,650,443,674,459,683,456,688,439,678,412,654,387,626,349,564,322,505,308,463"/>
+<area shape="rect" id="Node000015" href="$class_console.html#af9a912d4a33944a79f6ccdfd669dd594" title="Clear the serial terminal and print the FCS Gunner Console startup banner." alt="" coords="488,384,632,411"/>
+<area shape="poly" id="edge15_Node000002_Node000015" title=" " alt="" coords="376,431,474,412,475,417,377,437"/>
+<area shape="rect" id="Node000016" href="$class_console.html#a9a279c7f9db4edf19e44a2eb50471348" title="Print a plain C&#45;string followed by CRLF." alt="" coords="504,739,616,765"/>
+<area shape="poly" id="edge19_Node000002_Node000016" title=" " alt="" coords="312,461,323,512,347,584,364,622,385,660,412,695,443,725,465,737,489,745,488,750,463,742,439,729,408,698,381,663,359,625,342,585,318,513,306,462"/>
+<area shape="rect" id="Node000017" href="$_console_8cpp.html#ad12377eb481f444f583bdc71f52163c6" title="Scan 7&#45;bit I2C addresses 0x01..0x7E on Wire and print recognized Gunner ICs." alt="" coords="515,333,605,360"/>
+<area shape="poly" id="edge21_Node000002_Node000017" title=" " alt="" coords="325,432,376,400,440,370,499,353,501,358,442,374,378,405,328,436"/>
+<area shape="rect" id="Node000018" href="$class_led_controller.html#a4ac9637acdff8d636b721bb81a70bb2b" title="Enable or disable Lamp Test (BIT) mode (forces all 48 LEDs ON; restores _savedChannelLevels when deac..." alt="" coords="470,56,651,83"/>
+<area shape="poly" id="edge25_Node000002_Node000018" title=" " alt="" coords="305,434,312,372,332,279,349,228,372,179,402,132,439,93,454,82,457,87,443,97,406,136,377,181,354,230,337,280,317,372,310,435"/>
+<area shape="rect" id="Node000019" href="$class_led_controller.html#a1ad361b93b6bfefb6c9195da274b097d" title="Trigger a non&#45;blocking multi&#45;flash blink across all 48 LED channels." alt="" coords="480,107,641,133"/>
+<area shape="poly" id="edge27_Node000002_Node000019" title=" " alt="" coords="306,434,316,380,338,301,356,258,378,216,406,177,439,143,464,129,467,134,443,147,410,180,383,218,361,260,343,302,321,381,311,435"/>
+<area shape="rect" id="Node000020" href="$class_console.html#a8053fb0fe799768b5c08629ee95bf3da" title="Print a green [OK] log message." alt="" coords="497,789,623,816"/>
+<area shape="poly" id="edge29_Node000002_Node000020" title=" " alt="" coords="310,462,319,520,340,606,357,652,380,697,408,739,443,775,462,787,483,795,481,800,459,792,439,779,404,743,375,700,352,654,335,607,314,521,305,462"/>
+<area shape="rect" id="Node000021" href="$class_console.html#a6820c52464d378b24c732d0764df4421" title="Print a yellow [WARN] log message." alt="" coords="508,840,613,867"/>
+<area shape="poly" id="edge30_Node000002_Node000021" title=" " alt="" coords="310,461,315,527,334,627,351,681,374,734,404,784,443,826,466,840,494,848,492,854,464,845,439,830,400,787,369,737,346,683,329,628,310,528,304,462"/>
+<area shape="rect" id="Node000004" href="$class_led_controller.html#ab60ad991a8fb87f5744a32528843c16a" title="Write a uniform PWM duty to all 48 hardware channels directly." alt="" coords="755,81,895,108"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="628,155,679,143,773,111,775,116,680,148,629,160"/>
+<area shape="poly" id="edge5_Node000005_Node000004" title=" " alt="" coords="629,29,680,41,775,73,773,78,679,47,628,34"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="628,283,745,308,743,314,626,289"/>
+<area shape="poly" id="edge8_Node000006_Node000008" title=" " alt="" coords="656,283,681,295,697,309,706,323,715,337,729,351,762,369,759,374,726,355,710,341,702,326,693,312,678,300,653,288"/>
+<area shape="rect" id="Node000009" href="$class_input_manager.html#ae5e5b4c9cacd28c8e05ac6ff1c830f19" title="Disable JTAG (keeping SWD enabled) so PA15, PB3, and PB4 act as GPIOs." alt="" coords="727,259,923,285"/>
+<area shape="poly" id="edge9_Node000006_Node000009" title=" " alt="" coords="680,269,712,269,712,275,680,275"/>
+<area shape="poly" id="edge16_Node000015_Node000007" title=" " alt="" coords="630,381,679,369,766,344,768,349,680,375,632,386"/>
+<area shape="poly" id="edge17_Node000015_Node000008" title=" " alt="" coords="632,393,738,390,738,396,633,398"/>
+<area shape="poly" id="edge22_Node000017_Node000007" title=" " alt="" coords="606,341,741,331,741,337,606,346"/>
+<area shape="poly" id="edge23_Node000017_Node000008" title=" " alt="" coords="606,352,739,374,738,379,606,357"/>
+<area shape="poly" id="edge24_Node000017_Node000017" title=" " alt="" coords="518,335,510,325,515,315,532,309,560,307,591,309,607,316,605,321,590,314,560,312,533,314,519,319,515,324,522,331"/>
+<area shape="poly" id="edge26_Node000018_Node000004" title=" " alt="" coords="652,75,740,84,740,89,651,81"/>
+<area shape="poly" id="edge28_Node000019_Node000004" title=" " alt="" coords="641,110,740,100,740,105,641,115"/>
+</map>

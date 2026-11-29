@@ -1,0 +1,9 @@
+<map id="InputManager::diagnosePullResistors" name="InputManager::diagnosePullResistors">
+<area shape="rect" id="Node000001" title="Probe all 20 switches with INPUT_PULLUP / INPUT_PULLDOWN to detect external pull resistors,..." alt="" coords="5,56,244,83"/>
+<area shape="rect" id="Node000002" href="$class_console.html#a907225ac5bb284affd29b340224cab76" title="printf&#45;style formatted output wrapped in an ANSI color sequence." alt="" coords="321,5,458,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="198,53,305,32,306,37,199,58"/>
+<area shape="rect" id="Node000003" href="$class_console.html#ad9c8245dd2799e1313c5433181dde68b" title="Print a colored line wrapped in an ANSI color escape sequence." alt="" coords="318,56,461,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="244,67,302,67,302,72,244,72"/>
+<area shape="rect" id="Node000004" href="$class_input_manager.html#ae5e5b4c9cacd28c8e05ac6ff1c830f19" title="Disable JTAG (keeping SWD enabled) so PA15, PB3, and PB4 act as GPIOs." alt="" coords="292,107,487,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="199,81,301,101,300,106,198,86"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="InputManager::initRotarySwitch" name="InputManager::initRotarySwitch">
+<area shape="rect" id="Node000001" title="Configure rotary pins, infer active level from 1&#45;of&#45;5 majority, and read initial detent." alt="" coords="5,5,210,32"/>
+<area shape="rect" id="Node000002" href="$class_input_manager.html#a4cf17169b29867dc00f80f2246c66d98" title="Sample the 5 rotary pins and return the active detent index (0..4) or &#45;1." alt="" coords="258,5,489,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="210,16,242,16,242,21,210,21"/>
+</map>

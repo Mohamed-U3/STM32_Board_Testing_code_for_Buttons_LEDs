@@ -1,0 +1,19 @@
+<map id="Console::info" name="Console::info">
+<area shape="rect" id="Node000001" title="Print a cyan [INFO] log message." alt="" coords="541,81,639,108"/>
+<area shape="rect" id="Node000002" href="$class_led_controller.html#a0fb42f26680955cdc0edf6ecb600ffff" title="Probe and initialize all 3 PCA9685PW ICs safely with bounded retries." alt="" coords="336,5,474,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="545,77,492,53,445,35,447,30,494,48,547,72"/>
+<area shape="rect" id="Node000003" href="$group__app.html#ga4fc01d736fe50cf5b977f755b675f11d" title="Arduino startup entry point." alt="" coords="161,31,214,57"/>
+<area shape="poly" id="edge8_Node000001_Node000003" title=" " alt="" coords="525,89,214,50,215,45,526,84"/>
+<area shape="rect" id="Node000004" href="$class_console.html#aa6208e311aa770eea678e72e6f35024b" title="Parse and dispatch a completed CLI command string." alt="" coords="317,107,493,133"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="525,106,494,111,493,105,525,101"/>
+<area shape="rect" id="Node000007" href="$class_input_manager.html#a136d6afa55ee74eeda5eb72e78e3ee97" title="Non&#45;blocking input scanner and debouncer; call once per loop() iteration." alt="" coords="114,157,261,184"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="557,119,527,135,493,148,433,162,372,170,261,175,261,170,371,165,432,156,492,143,525,130,554,114"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="322,31,215,44,214,38,321,26"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="213,18,204,12,187,9,172,11,163,16,161,21,165,29,161,31,156,22,159,12,170,6,187,4,206,7,216,13"/>
+<area shape="rect" id="Node000005" href="$class_console.html#a7d259586eb61a69c0f8d443e5008940a" title="Non&#45;blocking serial command receiver; call once per loop() iteration." alt="" coords="105,107,269,133"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="302,123,270,123,270,117,302,117"/>
+<area shape="rect" id="Node000006" href="$group__app.html#gafe461d27b9c48d5921c00d521181f12f" title="Non&#45;blocking Arduino main scheduler loop." alt="" coords="12,132,57,159"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="90,139,58,144,57,139,89,134"/>
+<area shape="poly" id="edge7_Node000006_Node000006" title=" " alt="" coords="61,120,52,113,34,111,18,113,10,118,9,123,13,131,9,134,3,124,6,114,17,108,34,105,54,108,64,116"/>
+<area shape="poly" id="edge10_Node000007_Node000006" title=" " alt="" coords="98,159,57,152,58,146,99,153"/>
+</map>

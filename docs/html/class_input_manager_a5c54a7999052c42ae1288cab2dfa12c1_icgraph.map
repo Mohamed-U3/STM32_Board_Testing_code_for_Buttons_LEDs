@@ -1,0 +1,13 @@
+<map id="InputManager::diagnosePullResistors" name="InputManager::diagnosePullResistors">
+<area shape="rect" id="Node000001" title="Probe all 20 switches with INPUT_PULLUP / INPUT_PULLDOWN to detect external pull resistors,..." alt="" coords="541,67,779,93"/>
+<area shape="rect" id="Node000002" href="$class_console.html#aa6208e311aa770eea678e72e6f35024b" title="Parse and dispatch a completed CLI command string." alt="" coords="317,29,493,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="549,66,493,58,493,53,550,61"/>
+<area shape="rect" id="Node000005" href="$group__app.html#ga4fc01d736fe50cf5b977f755b675f11d" title="Arduino startup entry point." alt="" coords="378,104,432,131"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="550,99,433,116,432,111,549,94"/>
+<area shape="rect" id="Node000003" href="$class_console.html#a7d259586eb61a69c0f8d443e5008940a" title="Non&#45;blocking serial command receiver; call once per loop() iteration." alt="" coords="105,29,269,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="302,45,270,45,270,40,302,40"/>
+<area shape="rect" id="Node000004" href="$group__app.html#gafe461d27b9c48d5921c00d521181f12f" title="Non&#45;blocking Arduino main scheduler loop." alt="" coords="12,29,57,56"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="89,45,57,45,57,40,89,40"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="61,18,52,11,34,8,18,10,10,15,9,21,13,29,9,31,3,22,6,12,17,5,34,3,54,6,64,13"/>
+<area shape="poly" id="edge6_Node000005_Node000005" title=" " alt="" coords="441,99,443,93,438,88,425,84,405,83,380,85,368,91,368,97,379,106,376,110,363,100,364,88,378,80,405,77,426,79,441,84,448,91,447,100"/>
+</map>

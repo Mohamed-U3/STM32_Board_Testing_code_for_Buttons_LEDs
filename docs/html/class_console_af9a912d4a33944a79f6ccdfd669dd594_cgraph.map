@@ -1,0 +1,7 @@
+<map id="Console::printBanner" name="Console::printBanner">
+<area shape="rect" id="Node000001" title="Clear the serial terminal and print the FCS Gunner Console startup banner." alt="" coords="5,31,149,57"/>
+<area shape="rect" id="Node000002" href="$class_console.html#a907225ac5bb284affd29b340224cab76" title="printf&#45;style formatted output wrapped in an ANSI color sequence." alt="" coords="200,5,337,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="149,32,184,27,185,32,149,37"/>
+<area shape="rect" id="Node000003" href="$class_console.html#ad9c8245dd2799e1313c5433181dde68b" title="Print a colored line wrapped in an ANSI color escape sequence." alt="" coords="197,56,340,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="149,51,182,55,181,60,149,56"/>
+</map>

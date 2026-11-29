@@ -1,0 +1,9 @@
+<map id="include/LedController.h" name="include/LedController.h">
+<area shape="rect" id="Node000001" title="Multi&#45;chip PCA9685PW PWM LED controller with non&#45;blocking blink and Lamp Test (BIT) support for the G..." alt="" coords="42,5,197,32"/>
+<area shape="rect" id="Node000002" href="$_config_8h.html" title="Hardware pinout, I2C peripheral addresses, debounce timings, and optional LCD configuration for the F..." alt="" coords="8,80,79,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,34,69,71,66,67,104,31"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="102,80,289,107"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="135,31,173,67,170,71,131,34"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,155,82,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="46,107,46,139,41,139,41,107"/>
+</map>

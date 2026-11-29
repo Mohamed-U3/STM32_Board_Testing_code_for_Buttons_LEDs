@@ -1,0 +1,6 @@
+<map id="Console::init" name="Console::init">
+<area shape="rect" id="Node000001" title="Initialize DEBUG_SERIAL at the specified baud rate." alt="" coords="107,29,201,56"/>
+<area shape="rect" id="Node000002" href="$group__app.html#ga4fc01d736fe50cf5b977f755b675f11d" title="Arduino startup entry point." alt="" coords="5,29,59,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,45,59,45,59,40,91,40"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="52,16,45,10,32,8,20,10,13,14,12,20,15,28,10,30,7,20,9,11,18,5,32,3,47,5,55,12"/>
+</map>

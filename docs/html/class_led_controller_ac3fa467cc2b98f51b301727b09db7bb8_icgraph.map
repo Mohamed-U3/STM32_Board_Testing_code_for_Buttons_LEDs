@@ -1,0 +1,8 @@
+<map id="LedController::setChannel" name="LedController::setChannel">
+<area shape="rect" id="Node000001" title="Set one global channel (0..47) and store its duty in _savedChannelLevels." alt="" coords="322,29,494,56"/>
+<area shape="rect" id="Node000002" href="$class_keypad_controller.html#a37b3122be43876bc3a8178ae785e62ac" title="Poll the TCA8418 event FIFO and process the next press/release event if present." alt="" coords="105,29,274,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="306,45,274,45,274,40,306,40"/>
+<area shape="rect" id="Node000003" href="$group__app.html#gafe461d27b9c48d5921c00d521181f12f" title="Non&#45;blocking Arduino main scheduler loop." alt="" coords="12,29,57,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="90,45,58,45,58,40,90,40"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="61,18,53,11,35,8,18,10,10,15,9,21,14,29,9,32,3,22,6,12,17,5,35,3,56,6,65,14"/>
+</map>

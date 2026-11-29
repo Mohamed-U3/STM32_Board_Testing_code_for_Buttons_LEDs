@@ -1,0 +1,5 @@
+<map id="LedController::update" name="LedController::update">
+<area shape="rect" id="Node000001" title="Advance the non&#45;blocking blink animation state machine; call once per loop()." alt="" coords="5,5,151,32"/>
+<area shape="rect" id="Node000002" href="$class_led_controller.html#ab60ad991a8fb87f5744a32528843c16a" title="Write a uniform PWM duty to all 48 hardware channels directly." alt="" coords="199,5,338,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="151,16,183,16,183,21,151,21"/>
+</map>
