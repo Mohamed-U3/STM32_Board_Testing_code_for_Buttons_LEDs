@@ -1,0 +1,10 @@
+<map id="DisplayController::begin" name="DisplayController::begin">
+<area shape="rect" id="Node000001" title="Drive RW (PA1) LOW, initialize the 16x2 LCD, and show the boot banner." alt="" coords="5,55,166,81"/>
+<area shape="rect" id="Node000002" href="$class_console.html#a8053fb0fe799768b5c08629ee95bf3da" title="Print a green [OK] log line." alt="" coords="241,29,368,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="166,56,225,49,226,54,166,61"/>
+<area shape="rect" id="Node000004" href="$class_display_controller.html#ab925f324ebe87fffe52c58a2c34d2fdd" title="Write a space&#45;padded 16&#45;character string to a single LCD row." alt="" coords="214,80,395,107"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="166,75,198,78,198,84,166,80"/>
+<area shape="rect" id="Node000003" href="$_console_8cpp.html#a51ac2528c147dab1f7b4641f173267b5" title="Format and print a prefixed log line to DEBUG_SERIAL." alt="" coords="443,29,517,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="368,40,427,40,427,45,368,45"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="450,30,445,21,448,11,460,5,480,3,501,5,513,12,510,16,500,10,480,8,462,10,452,15,450,20,455,28"/>
+</map>

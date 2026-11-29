@@ -1,0 +1,14 @@
+<map id="KeypadController::isToggleLedMode" name="KeypadController::isToggleLedMode">
+<area shape="rect" id="Node000001" title="Query current keypad LED mode." alt="" coords="673,29,903,56"/>
+<area shape="rect" id="Node000002" href="$class_console.html#aa6208e311aa770eea678e72e6f35024b" title="Parse and dispatch a completed line received from the serial terminal." alt="" coords="317,29,493,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="658,35,541,33,494,36,493,31,541,28,658,29"/>
+<area shape="rect" id="Node000005" href="$_console_8cpp.html#a137ba29973a6b03f1f97509f9f0acc55" title="Print live status of PCA9685 drivers, IS31IO7326 config, LCD, and modes." alt="" coords="541,67,625,93"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="697,62,626,75,625,70,696,57"/>
+<area shape="rect" id="Node000003" href="$class_console.html#a7d259586eb61a69c0f8d443e5008940a" title="Non&#45;blocking serial command receiver; call once per loop() iteration." alt="" coords="105,29,269,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="302,45,270,45,270,40,302,40"/>
+<area shape="rect" id="Node000004" href="$group__app.html#gafe461d27b9c48d5921c00d521181f12f" title="Non&#45;blocking Arduino main scheduler loop." alt="" coords="12,29,57,56"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="89,45,57,45,57,40,89,40"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="61,18,52,11,34,8,18,10,10,15,9,21,13,29,9,31,3,22,6,12,17,5,34,3,54,6,64,13"/>
+<area shape="poly" id="edge6_Node000005_Node000002" title=" " alt="" coords="525,71,471,59,472,54,526,66"/>
+<area shape="poly" id="edge7_Node000005_Node000005" title=" " alt="" coords="613,54,603,48,583,45,564,47,555,52,552,57,557,65,552,68,547,58,551,48,563,42,583,40,604,43,616,49"/>
+</map>

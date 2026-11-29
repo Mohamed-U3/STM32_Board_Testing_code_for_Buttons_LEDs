@@ -1,0 +1,27 @@
+<map id="Console::printlnColor" name="Console::printlnColor">
+<area shape="rect" id="Node000001" title="Print a colored line wrapped in an ANSI color escape sequence." alt="" coords="732,129,875,156"/>
+<area shape="rect" id="Node000002" href="$class_console.html#af9a912d4a33944a79f6ccdfd669dd594" title="Clear the terminal screen and print the Data Entry Panel startup banner." alt="" coords="541,155,684,181"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="717,157,685,161,684,156,716,152"/>
+<area shape="rect" id="Node000007" href="$_console_8cpp.html#a9a7094bcc6f07135ae1452872cd5e13a" title="Print the interactive CLI command help table to Serial1." alt="" coords="576,29,649,56"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="769,122,729,96,683,70,648,56,650,51,685,66,732,91,772,118"/>
+<area shape="rect" id="Node000008" href="$_console_8cpp.html#a137ba29973a6b03f1f97509f9f0acc55" title="Print live status of PCA9685 drivers, IS31IO7326 config, LCD, and modes." alt="" coords="570,104,655,131"/>
+<area shape="poly" id="edge11_Node000001_Node000008" title=" " alt="" coords="716,134,654,125,655,120,717,129"/>
+<area shape="rect" id="Node000009" href="$class_console.html#a2136c8dbb9dbf312dec70138d3f47cf9" title="Scan 7&#45;bit I2C addresses 0x01..0x7E on Wire and identify known board ICs." alt="" coords="549,205,676,232"/>
+<area shape="poly" id="edge14_Node000001_Node000009" title=" " alt="" coords="759,165,685,196,655,207,653,202,683,191,757,160"/>
+<area shape="rect" id="Node000003" href="$class_console.html#aa6208e311aa770eea678e72e6f35024b" title="Parse and dispatch a completed line received from the serial terminal." alt="" coords="317,111,493,137"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="531,153,471,141,472,135,532,148"/>
+<area shape="rect" id="Node000006" href="$group__app.html#ga4fc01d736fe50cf5b977f755b675f11d" title="Arduino startup entry point." alt="" coords="378,192,432,219"/>
+<area shape="poly" id="edge6_Node000002_Node000006" title=" " alt="" coords="526,186,433,203,432,198,525,181"/>
+<area shape="rect" id="Node000004" href="$class_console.html#a7d259586eb61a69c0f8d443e5008940a" title="Non&#45;blocking serial command receiver; call once per loop() iteration." alt="" coords="105,111,269,137"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="302,127,270,127,270,121,302,121"/>
+<area shape="rect" id="Node000005" href="$group__app.html#gafe461d27b9c48d5921c00d521181f12f" title="Non&#45;blocking Arduino main scheduler loop." alt="" coords="12,111,57,137"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="89,127,57,127,57,121,89,121"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="61,99,52,92,34,89,18,91,10,96,9,102,13,110,9,113,3,103,6,93,17,86,34,84,54,87,64,95"/>
+<area shape="poly" id="edge7_Node000006_Node000006" title=" " alt="" coords="441,185,441,180,436,176,405,171,382,173,370,179,370,185,380,193,376,197,365,187,366,175,380,168,405,165,438,171,445,178,446,185"/>
+<area shape="poly" id="edge9_Node000007_Node000003" title=" " alt="" coords="562,63,542,70,439,113,437,108,540,66,560,58"/>
+<area shape="poly" id="edge10_Node000007_Node000007" title=" " alt="" coords="645,16,634,10,612,8,592,10,582,15,579,20,584,27,580,30,574,21,578,11,591,5,612,3,635,5,647,12"/>
+<area shape="poly" id="edge12_Node000008_Node000003" title=" " alt="" coords="554,122,493,124,493,119,554,117"/>
+<area shape="poly" id="edge13_Node000008_Node000008" title=" " alt="" coords="645,91,634,85,612,83,592,85,582,89,579,95,584,102,580,105,574,95,578,86,591,79,612,77,635,80,647,86"/>
+<area shape="poly" id="edge15_Node000009_Node000003" title=" " alt="" coords="551,201,539,196,515,177,491,158,451,140,453,135,494,154,518,173,542,191,553,197"/>
+<area shape="poly" id="edge16_Node000009_Node000006" title=" " alt="" coords="534,216,432,210,432,204,534,211"/>
+</map>

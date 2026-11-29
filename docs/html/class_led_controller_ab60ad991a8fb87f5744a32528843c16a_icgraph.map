@@ -1,0 +1,20 @@
+<map id="LedController::setAll" name="LedController::setAll">
+<area shape="rect" id="Node000001" title="Set all 48 channels to a uniform PWM level and persist it in saved state." alt="" coords="725,55,864,81"/>
+<area shape="rect" id="Node000002" href="$class_led_controller.html#a192492fac7690edce9b83c501becce40" title="Set all 48 LED channels to 0% OFF (0)." alt="" coords="541,29,677,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="709,59,677,55,678,49,710,54"/>
+<area shape="rect" id="Node000008" href="$class_led_controller.html#aeabbd6a4d30cd1f7fd37ede589443f32" title="Set all 48 LED channels to 100% ON (4095)." alt="" coords="541,80,677,107"/>
+<area shape="poly" id="edge9_Node000001_Node000008" title=" " alt="" coords="710,82,678,87,677,81,709,77"/>
+<area shape="rect" id="Node000003" href="$class_led_controller.html#a0fb42f26680955cdc0edf6ecb600ffff" title="Probe and initialize all 3 PCA9685PW chips at PCA9685_FREQ_HZ." alt="" coords="336,29,474,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="525,45,474,45,474,40,525,40"/>
+<area shape="rect" id="Node000005" href="$class_console.html#aa6208e311aa770eea678e72e6f35024b" title="Parse and dispatch a completed line received from the serial terminal." alt="" coords="317,80,493,107"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="538,63,462,82,461,77,537,58"/>
+<area shape="rect" id="Node000004" href="$group__app.html#ga4fc01d736fe50cf5b977f755b675f11d" title="Arduino startup entry point." alt="" coords="161,29,214,56"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="321,45,214,45,214,40,321,40"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="213,16,204,10,187,8,172,10,163,14,161,20,165,28,161,30,156,21,159,11,170,5,187,3,206,5,216,12"/>
+<area shape="rect" id="Node000006" href="$class_console.html#a7d259586eb61a69c0f8d443e5008940a" title="Non&#45;blocking serial command receiver; call once per loop() iteration." alt="" coords="105,80,269,107"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="302,96,270,96,270,91,302,91"/>
+<area shape="rect" id="Node000007" href="$group__app.html#gafe461d27b9c48d5921c00d521181f12f" title="Non&#45;blocking Arduino main scheduler loop." alt="" coords="12,80,57,107"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="89,96,57,96,57,91,89,91"/>
+<area shape="poly" id="edge8_Node000007_Node000007" title=" " alt="" coords="61,68,52,61,34,59,18,61,10,66,9,71,13,79,9,82,3,72,6,62,17,56,34,53,54,56,64,64"/>
+<area shape="poly" id="edge10_Node000008_Node000005" title=" " alt="" coords="525,96,493,96,493,91,525,91"/>
+</map>

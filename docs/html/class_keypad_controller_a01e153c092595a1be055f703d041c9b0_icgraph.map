@@ -1,0 +1,11 @@
+<map id="KeypadController::onKeyStateChanged" name="KeypadController::onKeyStateChanged">
+<area shape="rect" id="Node000001" title="Emit console log, LCD update, and mapped PCA9685 LED update on a real key edge." alt="" coords="620,23,817,65"/>
+<area shape="rect" id="Node000002" href="$class_keypad_controller.html#a350b02d3fc9a653d7fd5757ce291c60c" title="Validate bounds, suppress duplicate long&#45;press frames, and dispatch state changes." alt="" coords="322,5,572,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="604,36,572,33,573,28,604,31"/>
+<area shape="rect" id="Node000003" href="$class_keypad_controller.html#a37b3122be43876bc3a8178ae785e62ac" title="Non&#45;blocking periodic keypad poller; call once per loop() iteration." alt="" coords="105,31,274,57"/>
+<area shape="poly" id="edge5_Node000001_Node000003" title=" " alt="" coords="605,47,274,47,274,41,605,41"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="306,35,275,38,274,33,306,30"/>
+<area shape="rect" id="Node000004" href="$group__app.html#gafe461d27b9c48d5921c00d521181f12f" title="Non&#45;blocking Arduino main scheduler loop." alt="" coords="12,31,57,57"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="90,47,58,47,58,41,90,41"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="61,20,53,12,35,9,18,11,10,16,9,22,14,30,9,33,3,23,6,13,17,6,35,4,56,7,65,16"/>
+</map>

@@ -1,0 +1,8 @@
+<map id="printHelp" name="printHelp">
+<area shape="rect" id="Node000001" title="Print the interactive CLI command help table to Serial1." alt="" coords="5,31,79,57"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="15,31,10,22,13,12,24,6,42,4,61,7,71,13,68,18,59,12,42,9,26,11,17,16,15,21,20,29"/>
+<area shape="rect" id="Node000002" href="$class_console.html#a9a279c7f9db4edf19e44a2eb50471348" title="Print a plain C&#45;string followed by CRLF." alt="" coords="142,5,254,32"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="79,35,126,28,127,33,79,41"/>
+<area shape="rect" id="Node000003" href="$class_console.html#ad9c8245dd2799e1313c5433181dde68b" title="Print a colored line wrapped in an ANSI color escape sequence." alt="" coords="127,56,270,83"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="79,47,112,53,111,58,79,53"/>
+</map>

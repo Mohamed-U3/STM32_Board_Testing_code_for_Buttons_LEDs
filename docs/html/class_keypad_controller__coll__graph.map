@@ -1,0 +1,3 @@
+<map id="KeypadController" name="KeypadController">
+<area shape="rect" id="Node000001" title="Polls the IS31IO7326 Key Status Register (0x10), decodes matrix coordinates, tracks key states (inclu..." alt="" coords="5,5,193,928"/>
+</map>

@@ -1,0 +1,6 @@
+<map id="Console::error" name="Console::error">
+<area shape="rect" id="Node000001" title="Print a red [ERR] log line." alt="" coords="5,29,109,56"/>
+<area shape="rect" id="Node000002" href="$_console_8cpp.html#a51ac2528c147dab1f7b4641f173267b5" title="Format and print a prefixed log line to DEBUG_SERIAL." alt="" coords="157,29,231,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="109,40,141,40,141,45,109,45"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="170,30,166,21,168,11,178,5,194,3,211,5,220,12,216,16,209,10,194,8,180,10,173,14,171,20,175,28"/>
+</map>

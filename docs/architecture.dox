@@ -1,0 +1,157 @@
+/**
+ * @page architecture Architecture & System Diagrams
+ *
+ * This page visualizes the hardware interconnections, keypad-to-LED dataflow,
+ * non-blocking LED animation state machine, and firmware boot/runtime loop
+ * for the **Data Entry Panel** test firmware (`Data_Entery_Test`).
+ *
+ * ---
+ *
+ * @section arch_hw Hardware Architecture & Bus Topology
+ *
+ * @dot
+ * digraph HardwareTopology {
+ *   rankdir=LR;
+ *   graph [fontname="Helvetica", fontsize=11, bgcolor="transparent", pad=0.25, nodesep=0.4, ranksep=0.7];
+ *   node  [fontname="Helvetica", fontsize=10, shape=box, style="rounded,filled", color="#334155", penwidth=1.4];
+ *   edge  [fontname="Helvetica", fontsize=9, color="#475569"];
+ *
+ *   mcu [label="STM32F103C8T6\n(Blue Pill @ 72 MHz)\n\nPA1-PA7 : 16x2 LCD\nPA9/PA10: Serial1 (9600)\nPB6/PB7 : I2C1 (400 kHz)\nPC13    : Heartbeat LED", fillcolor="#dbeafe", color="#1d4ed8", penwidth=2];
+ *
+ *   uart [label="USB-TTL Adapter\nSerial1 CLI (9600 8N1)\nANSI Colors + Commands", fillcolor="#f1f5f9"];
+ *   lcd  [label="16x2 Parallel LCD\n(HD44780 4-Bit Mode)\nRS=PA2 RW=PA1 EN=PA3\nD4-D7=PA4-PA7 | J1=POT", fillcolor="#dcfce7", color="#15803d"];
+ *   hb   [label="Onboard LED (PC13)\n1 Hz Active-LOW Heartbeat", fillcolor="#fef9c3", color="#a16207"];
+ *
+ *   subgraph cluster_i2c {
+ *     label="I2C1 Bus — Fast Mode 400 kHz (PB6 SCL / PB7 SDA)";
+ *     style="dashed,rounded";
+ *     color="#0284c7";
+ *     fontcolor="#0369a1";
+ *
+ *     kp   [label="IS31IO7326 (0x58)\n8x5 Key-Scan Matrix\nROW0-7 -> PP0-7\nCOL0-4 -> OD0-4\n(AD1=0, AD0=0)", fillcolor="#fae8ff", color="#7e22ce"];
+ *     pca1 [label="PCA9685PW #1 (0x40)\n16-Ch PWM @ 1 kHz\nCOL0-1 -> LED00-15\n(Global CH 00-15)", fillcolor="#ffedd5", color="#c2410c"];
+ *     pca2 [label="PCA9685PW #2 (0x41)\n16-Ch PWM @ 1 kHz\nCOL2-3 -> LED00-15\n(Global CH 16-31)", fillcolor="#ffedd5", color="#c2410c"];
+ *     pca3 [label="PCA9685PW #3 (0x42)\n16-Ch PWM @ 1 kHz\nCOL4   -> LED00-07\n(Spare CH 40-47)", fillcolor="#ffedd5", color="#c2410c"];
+ *   }
+ *
+ *   btns [label="40 Illuminated Buttons\n(BTN01 - BTN40)\n8 Rows x 5 Columns", fillcolor="#e0e7ff", color="#3730a3"];
+ *
+ *   mcu  -> uart [dir=both, label="PA9 TX / PA10 RX"];
+ *   mcu  -> lcd  [label="PA1-PA7 (4-bit)"];
+ *   mcu  -> hb   [label="PC13"];
+ *
+ *   mcu  -> kp   [dir=both, label="I2C 0x58"];
+ *   mcu  -> pca1 [label="I2C 0x40"];
+ *   mcu  -> pca2 [label="I2C 0x41"];
+ *   mcu  -> pca3 [label="I2C 0x42"];
+ *
+ *   btns -> kp   [label="ROW0-7 / COL0-4"];
+ *   pca1 -> btns [label="LED00-15 (COL0-1)"];
+ *   pca2 -> btns [label="LED00-15 (COL2-3)"];
+ *   pca3 -> btns [label="LED00-07 (COL4)"];
+ * }
+ * @enddot
+ *
+ * ---
+ *
+ * @section arch_dataflow Keypad Event & Button-to-LED Dataflow
+ *
+ * @dot
+ * digraph KeyDataflow {
+ *   rankdir=TB;
+ *   graph [fontname="Helvetica", fontsize=11, bgcolor="transparent", pad=0.2, ranksep=0.5];
+ *   node  [fontname="Helvetica", fontsize=10, shape=box, style="rounded,filled", color="#334155"];
+ *   edge  [fontname="Helvetica", fontsize=9, color="#475569"];
+ *
+ *   poll  [label="KeypadController::update()\nPoll IS31IO7326 Reg 0x10 every 5 ms\n(Drain while DN bit 7 == 1)", fillcolor="#fae8ff", color="#7e22ce"];
+ *   dec   [label="Decode Key Status Byte\nDN = bit 7 | KS = bit 6 | KM = bits 5:0\nPP = KM & 0x07 (Row 0..7)\nOD = (KM >> 3) & 0x07 (Col 0..4)", fillcolor="#f3e8ff"];
+ *   k0    [label="BTN1 (K0) Release Watchdog\nLE=1 (40 ms repeat) -> 180 ms timeout\nSynthesizes K0 RELEASE without INT pin", fillcolor="#fef3c7", color="#b45309"];
+ *   edgef [label="KeypadController::processDecodedKey()\nBounds check + suppress LE=1 repeat duplicates\nEmit only real PRESS / RELEASE edges", fillcolor="#dbeafe", color="#1d4ed8"];
+ *   map   [label="LedController::mapButtonToLed(row, col)\nBTN = row*5 + col + 1\nCOL0-1 -> 0x40 (row*2 + col)\nCOL2-3 -> 0x41 (row*2 + col-2)\nCOL4   -> 0x42 (row)", fillcolor="#ffedd5", color="#c2410c"];
+ *
+ *   out_uart [label="Console::printfColor()\n[KEYPAD] PRESSED/RELEASE BTNxx\n-> PCA 0x4x LEDxx (Global CH xx)", fillcolor="#f1f5f9"];
+ *   out_lcd  [label="DisplayController::showKeypadEvent()\nLine 0: PRS/RLS BTNxx Rx Cy\nLine 1: 0x4x LEDxx CH:xx", fillcolor="#dcfce7", color="#15803d"];
+ *   out_led  [label="LedController::setChannel()\nMOMENTARY: ON while held\nTOGGLE: Flip on each press", fillcolor="#ffedd5", color="#c2410c"];
+ *
+ *   poll  -> dec   [label="raw != 0x00 (or iter > 0)"];
+ *   poll  -> k0    [label="if K0 held"];
+ *   dec   -> edgef;
+ *   k0    -> edgef [label="timeout >= 180 ms"];
+ *   edgef -> map   [label="onKeyStateChanged()"];
+ *   map   -> out_uart;
+ *   map   -> out_lcd;
+ *   map   -> out_led;
+ * }
+ * @enddot
+ *
+ * ---
+ *
+ * @section arch_led_fsm LedController Non-Blocking Mode State Machine
+ *
+ * @dot
+ * digraph LedStateMachine {
+ *   rankdir=LR;
+ *   graph [fontname="Helvetica", fontsize=11, bgcolor="transparent", pad=0.25, ranksep=0.65];
+ *   node  [fontname="Helvetica", fontsize=10, shape=box, style="rounded,filled", color="#334155"];
+ *   edge  [fontname="Helvetica", fontsize=9, color="#475569"];
+ *
+ *   normal [label="NORMAL (Saved Levels)\nOutputs mirror\n_savedChannelLevels[0..47]", fillcolor="#dcfce7", color="#15803d", penwidth=2];
+ *   blink  [label="BLINK (POST / CLI)\nwriteAllRaw(4095 / 0)\n_blinkFlashesRemaining--", fillcolor="#dbeafe", color="#1d4ed8"];
+ *   chase  [label="CHASE SWEEP\nWalks Global CH 0..47\nUpdates 16x2 LCD each step", fillcolor="#fef9c3", color="#a16207"];
+ *   lamp   [label="LAMP TEST\nAll 48 channels forced ON\nSaved levels preserved", fillcolor="#fee2e2", color="#b91c1c"];
+ *
+ *   normal -> blink  [label="startBlink()"];
+ *   blink  -> normal [label="flashes == 0\nrestoreSavedLevels()"];
+ *   blink  -> lamp   [label="flashes == 0 &\n_lampTestActive"];
+ *
+ *   normal -> chase  [label="startChase()"];
+ *   chase  -> normal [label="stopChase() or CH 47 done\nrestoreSavedLevels()"];
+ *
+ *   normal -> lamp   [label="setLampTest(true)"];
+ *   chase  -> lamp   [label="setLampTest(true)"];
+ *   blink  -> lamp   [label="setLampTest(true)"];
+ *   lamp   -> normal [label="setLampTest(false)\nrestoreSavedLevels()"];
+ * }
+ * @enddot
+ *
+ * ---
+ *
+ * @section arch_runtime Firmware Boot & Main Loop Flow
+ *
+ * @dot
+ * digraph RuntimeFlow {
+ *   rankdir=TB;
+ *   graph [fontname="Helvetica", fontsize=11, bgcolor="transparent", pad=0.2, ranksep=0.4];
+ *   node  [fontname="Helvetica", fontsize=10, shape=box, style="rounded,filled", color="#334155"];
+ *   edge  [fontname="Helvetica", fontsize=9, color="#475569"];
+ *
+ *   subgraph cluster_setup {
+ *     label="setup() — Boot Initialization";
+ *     style="rounded";
+ *     color="#1d4ed8";
+ *     fontcolor="#1e40af";
+ *     s1 [label="1. Init PC13 Heartbeat LED & Serial1 (9600 baud) + Banner", fillcolor="#eff6ff"];
+ *     s2 [label="2. displayCtrl.begin() -> Parallel 16x2 LCD (PA1-PA7)", fillcolor="#eff6ff"];
+ *     s3 [label="3. Wire.begin() + Wire.setClock(400 kHz) + Console::scanI2C()", fillcolor="#eff6ff"];
+ *     s4 [label="4. ledCtrl.begin() (0x40..0x42, re-apply 400 kHz) + keypadCtrl.begin() (0x58)", fillcolor="#eff6ff"];
+ *     s5 [label="5. displayCtrl.showInitSummary() + ledCtrl.startBlink(2, 100, 100)", fillcolor="#eff6ff"];
+ *     s1 -> s2 -> s3 -> s4 -> s5;
+ *   }
+ *
+ *   subgraph cluster_loop {
+ *     label="loop() — Non-Blocking Cooperative Scheduler";
+ *     style="rounded";
+ *     color="#15803d";
+ *     fontcolor="#166534";
+ *     l1 [label="Console::pollCommands()\nInteractive Serial1 CLI", fillcolor="#f0fdf4"];
+ *     l2 [label="keypadCtrl.update()\nIS31IO7326 5 ms poll + K0 watchdog", fillcolor="#f0fdf4"];
+ *     l3 [label="ledCtrl.update()\nPOST blink & chase state machines", fillcolor="#f0fdf4"];
+ *     l4 [label="PC13 Heartbeat Toggle\n(every 500 ms -> 1 Hz)", fillcolor="#f0fdf4"];
+ *     l1 -> l2 -> l3 -> l4;
+ *     l4 -> l1 [label="repeat", style="dashed"];
+ *   }
+ *
+ *   s5 -> l1 [label="enter loop()"];
+ * }
+ * @enddot
+ */

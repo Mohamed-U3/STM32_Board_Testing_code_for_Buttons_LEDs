@@ -1,3 +1,12 @@
+/**
+ * @file main.cpp
+ * @brief Application entry points (`setup()` and `loop()`) for the Data Entry
+ *        Panel STM32F103 Blue Pill test firmware.
+ *
+ * @defgroup app Application Entry Point
+ * @brief Boot initialization sequence and non-blocking main scheduler loop.
+ * @{
+ */
 #include <Arduino.h>
 #include <Wire.h>
 #include "Config.h"
@@ -6,9 +15,17 @@
 #include "KeypadController.h"
 #include "DisplayController.h"
 
-static uint32_t s_lastHeartbeatMs = 0;
-static bool s_heartbeatState = false;
+static uint32_t s_lastHeartbeatMs = 0;  ///< Timestamp of last PC13 heartbeat toggle
+static bool s_heartbeatState = false;   ///< Current logical state of onboard heartbeat LED
 
+/**
+ * @brief Arduino startup entry point.
+ *
+ * Initializes `PC13` heartbeat LED, `Serial1` CLI (`9600` baud), 16x2 parallel
+ * LCD (`PA1–PA7`), `I2C1` at `400 kHz` Fast Mode (`PB6`/`PB7`), runs a boot
+ * I2C bus scan, initializes the three `PCA9685PW` drivers and `IS31IO7326`
+ * keypad controller, updates the LCD summary, and triggers a 2-blink POST.
+ */
 void setup() {
   // 1. Initialize Onboard LED (PC13, active LOW on Blue Pill)
   pinMode(LED_BUILTIN, OUTPUT);
@@ -40,6 +57,13 @@ void setup() {
   Console::success("System initialized. Data Entry Panel Test ready.\r\n");
 }
 
+/**
+ * @brief Non-blocking Arduino main scheduler loop.
+ *
+ * Services the `Serial1` CLI, polls the `IS31IO7326` matrix keypad, advances
+ * `LedController` blink/chase animations, and toggles the `PC13` heartbeat LED
+ * at 1 Hz (500 ms half-period).
+ */
 void loop() {
   uint32_t now = millis();
 
@@ -59,3 +83,4 @@ void loop() {
     digitalWrite(LED_BUILTIN, s_heartbeatState ? LOW : HIGH);
   }
 }
+/** @} */

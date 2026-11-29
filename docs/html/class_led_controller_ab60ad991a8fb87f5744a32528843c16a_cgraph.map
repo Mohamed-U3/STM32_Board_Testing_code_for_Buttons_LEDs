@@ -1,0 +1,5 @@
+<map id="LedController::setAll" name="LedController::setAll">
+<area shape="rect" id="Node000001" title="Set all 48 channels to a uniform PWM level and persist it in saved state." alt="" coords="5,5,145,32"/>
+<area shape="rect" id="Node000002" href="$class_led_controller.html#af14776450e5d728946173a39f11cc9cf" title="Write a raw PWM level to all 48 outputs without altering _savedChannelLevels." alt="" coords="193,5,369,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="145,16,177,16,177,21,145,21"/>
+</map>

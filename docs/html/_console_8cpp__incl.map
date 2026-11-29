@@ -1,0 +1,32 @@
+<map id="src/Console.cpp" name="src/Console.cpp">
+<area shape="rect" id="Node000001" title="Implementation of the ANSI&#45;colored Serial1 logger, I2C bus scanner, and non&#45;blocking interactive hard..." alt="" coords="519,5,635,32"/>
+<area shape="rect" id="Node000002" href="$_console_8h.html" title="ANSI&#45;colored Serial1 logger, I2C bus scanner, and interactive CLI." alt="" coords="490,80,571,107"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="571,34,549,68,544,66,567,31"/>
+<area shape="rect" id="Node000006" href="$_led_controller_8h.html" title="Multi&#45;chip PCA9685PW PWM LED driver manager, button&#45;to&#45;LED mapper, and non&#45;blocking blink/chase/lamp&#45;..." alt="" coords="44,80,153,107"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="519,31,169,82,168,77,518,25"/>
+<area shape="rect" id="Node000008" href="$_keypad_controller_8h.html" title="Lumissil IS31IO7326 8x5 I2C key&#45;scan matrix driver and state tracker." alt="" coords="178,80,310,107"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="519,35,318,79,316,74,518,30"/>
+<area shape="rect" id="Node000009" href="$_display_controller_8h.html" title="Controller for the 16x2 HD44780 parallel LCD on pins PA1–PA7." alt="" coords="334,80,466,107"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="547,35,446,76,444,71,545,30"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="594,80,654,107"/>
+<area shape="poly" id="edge13_Node000001_Node000011" title=" " alt="" coords="588,31,610,66,605,68,583,34"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="678,80,738,107"/>
+<area shape="poly" id="edge14_Node000001_Node000012" title=" " alt="" coords="601,30,673,70,670,74,599,35"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="762,80,825,107"/>
+<area shape="poly" id="edge15_Node000001_Node000013" title=" " alt="" coords="616,30,748,74,746,79,614,35"/>
+<area shape="rect" id="Node000014" title=" " alt="" coords="849,80,913,107"/>
+<area shape="poly" id="edge16_Node000001_Node000014" title=" " alt="" coords="635,30,834,77,833,82,634,35"/>
+<area shape="rect" id="Node000003" href="$_config_8h.html" title="Hardware pinout, I2C address map, IS31IO7326 register definitions, and timing constants for the Data ..." alt="" coords="234,155,304,181"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="490,108,320,155,318,150,489,103"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="496,155,565,181"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="533,107,533,139,528,139,528,107"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="231,229,307,256"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="272,182,272,214,266,214,266,182"/>
+<area shape="poly" id="edge6_Node000006_Node000003" title=" " alt="" coords="129,105,226,146,224,151,127,110"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="5,155,192,181"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="101,107,101,139,96,139,96,107"/>
+<area shape="poly" id="edge9_Node000008_Node000003" title=" " alt="" coords="251,106,262,139,257,141,246,108"/>
+<area shape="poly" id="edge11_Node000009_Node000003" title=" " alt="" coords="378,110,307,149,304,144,376,105"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="346,155,454,181"/>
+<area shape="poly" id="edge12_Node000009_Node000010" title=" " alt="" coords="402,107,402,139,397,139,397,107"/>
+</map>

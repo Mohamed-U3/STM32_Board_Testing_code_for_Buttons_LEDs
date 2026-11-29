@@ -1,0 +1,7 @@
+<map id="DisplayController::showLedChase" name="DisplayController::showLedChase">
+<area shape="rect" id="Node000001" title="Display the currently active channel during an LED chase sweep." alt="" coords="5,5,225,32"/>
+<area shape="rect" id="Node000002" href="$class_display_controller.html#a6c48641080681db04191a779164abea0" title="Display two arbitrary 16&#45;character status lines." alt="" coords="273,5,471,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="225,16,257,16,257,21,225,21"/>
+<area shape="rect" id="Node000003" href="$class_display_controller.html#ab925f324ebe87fffe52c58a2c34d2fdd" title="Write a space&#45;padded 16&#45;character string to a single LCD row." alt="" coords="519,5,700,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="472,16,503,16,503,21,472,21"/>
+</map>

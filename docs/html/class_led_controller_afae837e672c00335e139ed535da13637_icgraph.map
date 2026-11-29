@@ -1,0 +1,13 @@
+<map id="LedController::setDriverChannel" name="LedController::setDriverChannel">
+<area shape="rect" id="Node000001" title="Set a channel by driver index (0..2) and local pin (0..15)." alt="" coords="729,29,936,56"/>
+<area shape="rect" id="Node000002" href="$_console_8cpp.html#a6c75a31d340a314bfe936e2ea872ad73" title="Handle led &lt;ch&gt; &lt;0|1&gt; and led &lt;addr&gt; &lt;ch&gt; &lt;0|1&gt; CLI commands." alt="" coords="541,29,681,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="714,45,681,45,681,40,714,40"/>
+<area shape="poly" id="edge6_Node000002_Node000002" title=" " alt="" coords="646,16,634,10,611,8,589,10,578,15,575,20,580,27,576,30,570,21,574,11,588,5,611,3,635,5,648,12"/>
+<area shape="rect" id="Node000003" href="$class_console.html#aa6208e311aa770eea678e72e6f35024b" title="Parse and dispatch a completed line received from the serial terminal." alt="" coords="317,29,493,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="525,45,493,45,493,40,525,40"/>
+<area shape="rect" id="Node000004" href="$class_console.html#a7d259586eb61a69c0f8d443e5008940a" title="Non&#45;blocking serial command receiver; call once per loop() iteration." alt="" coords="105,29,269,56"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="302,45,270,45,270,40,302,40"/>
+<area shape="rect" id="Node000005" href="$group__app.html#gafe461d27b9c48d5921c00d521181f12f" title="Non&#45;blocking Arduino main scheduler loop." alt="" coords="12,29,57,56"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="89,45,57,45,57,40,89,40"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="61,18,52,11,34,8,18,10,10,15,9,21,13,29,9,31,3,22,6,12,17,5,34,3,54,6,64,13"/>
+</map>

@@ -1,0 +1,12 @@
+<map id="DisplayController::runSelfTest" name="DisplayController::runSelfTest">
+<area shape="rect" id="Node000001" title="Write a full 16x2 character verification pattern to the LCD." alt="" coords="5,43,201,69"/>
+<area shape="rect" id="Node000002" href="$class_display_controller.html#a6c48641080681db04191a779164abea0" title="Display two arbitrary 16&#45;character status lines." alt="" coords="249,12,447,39"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="201,41,233,37,234,42,201,46"/>
+<area shape="rect" id="Node000004" href="$class_console.html#a8053fb0fe799768b5c08629ee95bf3da" title="Print a green [OK] log line." alt="" coords="285,68,411,95"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="201,63,269,71,268,76,201,69"/>
+<area shape="rect" id="Node000003" href="$class_display_controller.html#ab925f324ebe87fffe52c58a2c34d2fdd" title="Write a space&#45;padded 16&#45;character string to a single LCD row." alt="" coords="495,5,676,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="447,20,479,19,479,24,448,25"/>
+<area shape="rect" id="Node000005" href="$_console_8cpp.html#a51ac2528c147dab1f7b4641f173267b5" title="Format and print a prefixed log line to DEBUG_SERIAL." alt="" coords="548,80,623,107"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="412,82,533,88,533,93,411,87"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="546,81,538,71,543,61,559,55,586,53,614,56,629,63,627,68,613,61,586,59,561,61,547,65,544,71,550,78"/>
+</map>

@@ -1,0 +1,42 @@
+<map id="DisplayController::writeLine" name="DisplayController::writeLine">
+<area shape="rect" id="Node000001" title="Write a space&#45;padded 16&#45;character string to a single LCD row." alt="" coords="1398,131,1579,157"/>
+<area shape="rect" id="Node000002" href="$class_display_controller.html#afce831bda4ce8d1498ae9cc4c7082e62" title="Drive RW (PA1) LOW, initialize the 16x2 LCD, and show the boot banner." alt="" coords="1171,55,1331,81"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="1429,128,1295,85,1296,79,1431,123"/>
+<area shape="rect" id="Node000004" href="$class_display_controller.html#a6c48641080681db04191a779164abea0" title="Display two arbitrary 16&#45;character status lines." alt="" coords="1152,156,1350,183"/>
+<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="1383,158,1351,161,1350,156,1382,153"/>
+<area shape="rect" id="Node000003" href="$group__app.html#ga4fc01d736fe50cf5b977f755b675f11d" title="Arduino startup entry point." alt="" coords="692,29,745,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="1168,54,1104,45,1000,40,898,39,746,44,746,38,897,34,1000,34,1104,40,1169,49"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="758,28,766,21,763,15,748,10,719,8,686,11,672,17,672,20,674,24,693,34,691,38,670,28,666,21,668,14,685,6,719,3,749,5,766,11,771,22,761,32"/>
+<area shape="rect" id="Node000005" href="$class_console.html#aa6208e311aa770eea678e72e6f35024b" title="Parse and dispatch a completed line received from the serial terminal." alt="" coords="359,207,535,233"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="1166,189,1104,197,947,210,790,218,535,223,535,218,790,213,947,205,1103,192,1165,183"/>
+<area shape="rect" id="Node000008" href="$class_display_controller.html#a6ee2e8066ba86154d569147e32a3a680" title="Write a full 16x2 character verification pattern to the LCD." alt="" coords="887,257,1082,284"/>
+<area shape="poly" id="edge9_Node000004_Node000008" title=" " alt="" coords="1211,193,1161,217,1105,241,1046,259,1045,254,1103,236,1159,213,1209,188"/>
+<area shape="rect" id="Node000009" href="$class_display_controller.html#a473c950f71733e7108d7e33eae127e0c" title="Display peripheral initialization readiness on the LCD." alt="" coords="867,55,1102,81"/>
+<area shape="poly" id="edge11_Node000004_Node000009" title=" " alt="" coords="1209,151,1159,126,1103,103,1045,84,1046,79,1105,97,1161,121,1211,146"/>
+<area shape="rect" id="Node000010" href="$class_display_controller.html#aaa6e917815734a490631b6285cbb1a93" title="Display a keypad press/release event and its mapped PCA9685 channel." alt="" coords="865,312,1104,339"/>
+<area shape="poly" id="edge13_Node000004_Node000010" title=" " alt="" coords="1230,196,1177,248,1142,275,1105,298,1065,314,1063,309,1103,294,1139,271,1173,244,1226,192"/>
+<area shape="rect" id="Node000014" href="$class_display_controller.html#a82d8b9873d2d47c76b92a23da1a7bd8f" title="Display the currently active channel during an LED chase sweep." alt="" coords="875,156,1094,183"/>
+<area shape="poly" id="edge19_Node000004_Node000014" title=" " alt="" coords="1136,172,1095,172,1095,167,1136,167"/>
+<area shape="rect" id="Node000016" href="$class_led_controller.html#ade949ad70ebac663575722ddd1fc5cf1" title="Advance non&#45;blocking POST/feedback blink and 48&#45;channel chase animations." alt="" coords="646,105,791,132"/>
+<area shape="poly" id="edge24_Node000004_Node000016" title=" " alt="" coords="1163,155,1103,147,936,132,792,124,792,118,937,126,1104,141,1164,150"/>
+<area shape="rect" id="Node000006" href="$class_console.html#a7d259586eb61a69c0f8d443e5008940a" title="Non&#45;blocking serial command receiver; call once per loop() iteration." alt="" coords="107,207,272,233"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="343,223,272,223,272,217,343,217"/>
+<area shape="rect" id="Node000007" href="$group__app.html#gafe461d27b9c48d5921c00d521181f12f" title="Non&#45;blocking Arduino main scheduler loop." alt="" coords="12,207,57,233"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="92,223,58,223,58,217,92,217"/>
+<area shape="poly" id="edge8_Node000007_Node000007" title=" " alt="" coords="61,196,53,188,35,185,18,187,10,192,9,198,14,206,9,209,3,199,6,189,17,182,35,180,56,183,65,192"/>
+<area shape="poly" id="edge10_Node000008_Node000005" title=" " alt="" coords="871,264,620,241,535,232,535,227,620,236,872,259"/>
+<area shape="poly" id="edge12_Node000009_Node000003" title=" " alt="" coords="852,58,746,48,746,42,852,53"/>
+<area shape="rect" id="Node000011" href="$class_keypad_controller.html#a01e153c092595a1be055f703d041c9b0" title="Emit console log, LCD update, and mapped PCA9685 LED update on a real key edge." alt="" coords="620,308,817,351"/>
+<area shape="poly" id="edge14_Node000010_Node000011" title=" " alt="" coords="850,330,818,331,818,325,850,325"/>
+<area shape="rect" id="Node000012" href="$class_keypad_controller.html#a350b02d3fc9a653d7fd5757ce291c60c" title="Validate bounds, suppress duplicate long&#45;press frames, and dispatch state changes." alt="" coords="322,316,572,343"/>
+<area shape="poly" id="edge15_Node000011_Node000012" title=" " alt="" coords="604,332,572,332,572,327,604,327"/>
+<area shape="rect" id="Node000013" href="$class_keypad_controller.html#a37b3122be43876bc3a8178ae785e62ac" title="Non&#45;blocking periodic keypad poller; call once per loop() iteration." alt="" coords="105,265,274,292"/>
+<area shape="poly" id="edge18_Node000011_Node000013" title=" " alt="" coords="604,311,572,307,414,292,274,284,274,279,414,287,572,301,605,306"/>
+<area shape="poly" id="edge16_Node000012_Node000013" title=" " alt="" coords="360,315,260,295,261,290,361,310"/>
+<area shape="poly" id="edge17_Node000013_Node000007" title=" " alt="" coords="137,262,57,231,59,226,139,257"/>
+<area shape="rect" id="Node000015" href="$class_led_controller.html#aef1b450860be88cccd165997254e04fa" title="Start a non&#45;blocking 48&#45;channel walking LED sweep across all 3 drivers." alt="" coords="634,156,804,183"/>
+<area shape="poly" id="edge20_Node000014_Node000015" title=" " alt="" coords="859,172,804,172,804,167,859,167"/>
+<area shape="poly" id="edge22_Node000014_Node000016" title=" " alt="" coords="895,155,792,135,793,130,897,150"/>
+<area shape="poly" id="edge21_Node000015_Node000005" title=" " alt="" coords="629,189,523,209,522,203,628,184"/>
+<area shape="poly" id="edge23_Node000016_Node000007" title=" " alt="" coords="631,126,524,134,393,148,249,168,106,197,58,213,57,208,105,192,248,163,392,143,524,129,630,121"/>
+</map>

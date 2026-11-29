@@ -1,0 +1,5 @@
+<map id="KeypadController::readConfigRegister" name="KeypadController::readConfigRegister">
+<area shape="rect" id="Node000001" title="Read Configuration Register 0x08." alt="" coords="5,5,198,48"/>
+<area shape="rect" id="Node000002" href="$class_keypad_controller.html#a915145fffba160d54d98758fb95b3f5b" title="Read one byte from an IS31IO7326 register using I2C repeated START." alt="" coords="246,13,449,40"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="198,24,230,24,230,29,198,29"/>
+</map>

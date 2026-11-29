@@ -1,0 +1,21 @@
+<map id="LedController::mapButtonToLed" name="LedController::mapButtonToLed">
+<area shape="rect" id="Node000001" title="Map keypad matrix coordinates (row, col) to a PCA9685 LED channel." alt="" coords="865,59,1070,85"/>
+<area shape="rect" id="Node000002" href="$_console_8cpp.html#a5001897ee61b158f095a92075afbabf7" title="Handle btn &lt;1&#45;40&gt; &lt;0|1&gt; CLI command to test any button&#39;s mapped LED." alt="" coords="649,29,788,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="850,61,789,54,789,48,850,55"/>
+<area shape="rect" id="Node000006" href="$class_keypad_controller.html#a01e153c092595a1be055f703d041c9b0" title="Emit console log, LCD update, and mapped PCA9685 LED update on a real key edge." alt="" coords="620,80,817,123"/>
+<area shape="poly" id="edge7_Node000001_Node000006" title=" " alt="" coords="850,89,818,92,817,87,850,83"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="762,17,747,10,719,8,693,10,678,15,675,20,681,27,677,31,670,21,675,11,691,5,719,3,749,5,764,12"/>
+<area shape="rect" id="Node000003" href="$class_console.html#aa6208e311aa770eea678e72e6f35024b" title="Parse and dispatch a completed line received from the serial terminal." alt="" coords="359,29,535,56"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="633,45,535,45,535,40,633,40"/>
+<area shape="rect" id="Node000004" href="$class_console.html#a7d259586eb61a69c0f8d443e5008940a" title="Non&#45;blocking serial command receiver; call once per loop() iteration." alt="" coords="107,29,272,56"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="343,45,272,45,272,40,343,40"/>
+<area shape="rect" id="Node000005" href="$group__app.html#gafe461d27b9c48d5921c00d521181f12f" title="Non&#45;blocking Arduino main scheduler loop." alt="" coords="12,55,57,81"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="92,61,58,67,57,62,91,56"/>
+<area shape="poly" id="edge6_Node000005_Node000005" title=" " alt="" coords="61,44,53,36,35,33,18,35,10,40,9,46,14,54,9,57,3,47,6,37,17,30,35,28,56,31,65,40"/>
+<area shape="rect" id="Node000007" href="$class_keypad_controller.html#a350b02d3fc9a653d7fd5757ce291c60c" title="Validate bounds, suppress duplicate long&#45;press frames, and dispatch state changes." alt="" coords="322,80,572,107"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="604,101,572,100,572,94,604,95"/>
+<area shape="rect" id="Node000008" href="$class_keypad_controller.html#a37b3122be43876bc3a8178ae785e62ac" title="Non&#45;blocking periodic keypad poller; call once per loop() iteration." alt="" coords="105,80,274,107"/>
+<area shape="poly" id="edge11_Node000006_Node000008" title=" " alt="" coords="604,119,572,121,447,128,321,121,249,110,250,105,322,116,447,122,572,116,604,114"/>
+<area shape="poly" id="edge9_Node000007_Node000008" title=" " alt="" coords="306,96,274,96,274,91,306,91"/>
+<area shape="poly" id="edge10_Node000008_Node000005" title=" " alt="" coords="90,80,57,74,58,69,91,74"/>
+</map>

@@ -1,0 +1,38 @@
+<map id="LedController::writeAllRaw" name="LedController::writeAllRaw">
+<area shape="rect" id="Node000001" title="Write a raw PWM level to all 48 outputs without altering _savedChannelLevels." alt="" coords="988,132,1165,159"/>
+<area shape="rect" id="Node000002" href="$class_led_controller.html#ab60ad991a8fb87f5744a32528843c16a" title="Set all 48 channels to a uniform PWM level and persist it in saved state." alt="" coords="786,157,925,184"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="974,160,926,165,925,160,973,154"/>
+<area shape="rect" id="Node000010" href="$class_led_controller.html#af82a15a147d885551c3a3d1df6c2682a" title="Toggle PWM output polarity inversion (Active HIGH vs Active LOW / common&#45;anode)." alt="" coords="777,107,934,133"/>
+<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="973,136,934,132,935,126,973,131"/>
+<area shape="rect" id="Node000011" href="$class_led_controller.html#a4ac9637acdff8d636b721bb81a70bb2b" title="Enable or disable Lamp Test mode (forces all 48 LEDs ON without altering saved states)." alt="" coords="541,5,722,32"/>
+<area shape="poly" id="edge14_Node000001_Node000011" title=" " alt="" coords="1050,123,1002,82,972,62,939,46,885,30,829,21,722,16,723,10,829,16,886,25,941,42,974,57,1005,78,1053,119"/>
+<area shape="rect" id="Node000012" href="$class_led_controller.html#a1ad361b93b6bfefb6c9195da274b097d" title="Start a non&#45;blocking full&#45;panel blink sequence; restores saved levels when finished." alt="" coords="551,259,712,285"/>
+<area shape="poly" id="edge16_Node000001_Node000012" title=" " alt="" coords="1028,167,941,199,813,234,699,261,698,255,812,229,940,193,1027,162"/>
+<area shape="rect" id="Node000013" href="$class_led_controller.html#aef1b450860be88cccd165997254e04fa" title="Start a non&#45;blocking 48&#45;channel walking LED sweep across all 3 drivers." alt="" coords="770,56,940,83"/>
+<area shape="poly" id="edge19_Node000001_Node000013" title=" " alt="" coords="1025,128,939,97,904,86,905,81,941,92,1027,123"/>
+<area shape="rect" id="Node000014" href="$class_led_controller.html#ade949ad70ebac663575722ddd1fc5cf1" title="Advance non&#45;blocking POST/feedback blink and 48&#45;channel chase animations." alt="" coords="332,309,478,336"/>
+<area shape="poly" id="edge21_Node000001_Node000014" title=" " alt="" coords="1052,172,1003,212,942,249,882,273,819,292,755,306,692,316,574,326,478,328,478,323,574,321,691,311,754,301,818,287,880,268,939,244,1000,207,1048,167"/>
+<area shape="rect" id="Node000003" href="$class_led_controller.html#a192492fac7690edce9b83c501becce40" title="Set all 48 LED channels to 0% OFF (0)." alt="" coords="563,208,700,235"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="778,191,694,210,693,205,777,185"/>
+<area shape="rect" id="Node000009" href="$class_led_controller.html#aeabbd6a4d30cd1f7fd37ede589443f32" title="Set all 48 LED channels to 100% ON (4095)." alt="" coords="563,157,700,184"/>
+<area shape="poly" id="edge10_Node000002_Node000009" title=" " alt="" coords="770,173,700,173,700,168,770,168"/>
+<area shape="rect" id="Node000004" href="$class_led_controller.html#a0fb42f26680955cdc0edf6ecb600ffff" title="Probe and initialize all 3 PCA9685PW chips at PCA9685_FREQ_HZ." alt="" coords="336,208,474,235"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="548,224,474,224,474,219,548,219"/>
+<area shape="rect" id="Node000006" href="$class_console.html#aa6208e311aa770eea678e72e6f35024b" title="Parse and dispatch a completed line received from the serial terminal." alt="" coords="317,157,493,184"/>
+<area shape="poly" id="edge6_Node000003_Node000006" title=" " alt="" coords="553,207,467,187,468,182,554,201"/>
+<area shape="rect" id="Node000005" href="$group__app.html#ga4fc01d736fe50cf5b977f755b675f11d" title="Arduino startup entry point." alt="" coords="161,239,214,265"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="322,236,215,251,214,246,321,230"/>
+<area shape="poly" id="edge5_Node000005_Node000005" title=" " alt="" coords="213,226,204,220,187,217,172,219,163,224,161,229,165,237,161,239,156,230,159,220,170,214,187,212,206,215,216,221"/>
+<area shape="rect" id="Node000007" href="$class_console.html#a7d259586eb61a69c0f8d443e5008940a" title="Non&#45;blocking serial command receiver; call once per loop() iteration." alt="" coords="105,161,269,188"/>
+<area shape="poly" id="edge7_Node000006_Node000007" title=" " alt="" coords="302,175,270,176,270,170,302,170"/>
+<area shape="rect" id="Node000008" href="$group__app.html#gafe461d27b9c48d5921c00d521181f12f" title="Non&#45;blocking Arduino main scheduler loop." alt="" coords="12,233,57,260"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="127,196,106,205,56,235,54,230,104,200,124,191"/>
+<area shape="poly" id="edge9_Node000008_Node000008" title=" " alt="" coords="61,222,52,215,34,212,18,214,10,219,9,225,13,233,9,235,3,226,6,216,17,209,34,207,54,210,64,217"/>
+<area shape="poly" id="edge11_Node000009_Node000006" title=" " alt="" coords="548,173,493,173,493,168,548,168"/>
+<area shape="poly" id="edge13_Node000010_Node000006" title=" " alt="" coords="762,128,656,136,541,148,473,159,472,154,540,143,655,130,761,122"/>
+<area shape="poly" id="edge15_Node000011_Node000006" title=" " alt="" coords="568,40,542,53,505,79,470,108,420,159,416,155,467,104,501,75,539,48,565,36"/>
+<area shape="poly" id="edge18_Node000012_Node000005" title=" " alt="" coords="535,270,214,256,214,250,535,265"/>
+<area shape="poly" id="edge17_Node000012_Node000006" title=" " alt="" coords="550,255,539,249,524,236,514,223,506,210,491,198,467,187,470,182,494,194,510,207,519,220,528,232,542,244,553,250"/>
+<area shape="poly" id="edge20_Node000013_Node000006" title=" " alt="" coords="755,81,651,96,541,120,485,139,437,159,435,154,483,134,540,115,650,91,754,76"/>
+<area shape="poly" id="edge22_Node000014_Node000008" title=" " alt="" coords="316,318,214,304,104,280,57,261,59,256,106,275,215,299,317,313"/>
+</map>

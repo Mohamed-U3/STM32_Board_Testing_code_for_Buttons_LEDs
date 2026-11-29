@@ -1,0 +1,5 @@
+<map id="LedController::setChannel" name="LedController::setChannel">
+<area shape="rect" id="Node000001" title="Set a single global channel (0..47) and persist it in saved state." alt="" coords="5,5,178,32"/>
+<area shape="rect" id="Node000002" href="$class_led_controller.html#abede61e903fb8d893bd4a8e66e5576ea" title="Write a raw PWM level to one online driver pin." alt="" coords="226,5,414,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="178,16,210,16,210,21,178,21"/>
+</map>

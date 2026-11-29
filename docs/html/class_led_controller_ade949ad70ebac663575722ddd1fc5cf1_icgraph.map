@@ -1,0 +1,6 @@
+<map id="LedController::update" name="LedController::update">
+<area shape="rect" id="Node000001" title="Advance non&#45;blocking POST/feedback blink and 48&#45;channel chase animations." alt="" coords="103,29,248,56"/>
+<area shape="rect" id="Node000002" href="$group__app.html#gafe461d27b9c48d5921c00d521181f12f" title="Non&#45;blocking Arduino main scheduler loop." alt="" coords="10,29,55,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="87,45,56,45,56,40,87,40"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="56,16,48,10,32,8,18,10,10,14,8,20,12,28,7,30,3,21,6,11,16,5,32,3,50,5,59,12"/>
+</map>

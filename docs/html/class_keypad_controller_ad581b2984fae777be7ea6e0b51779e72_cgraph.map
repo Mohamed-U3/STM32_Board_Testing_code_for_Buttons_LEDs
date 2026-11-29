@@ -1,0 +1,20 @@
+<map id="KeypadController::begin" name="KeypadController::begin">
+<area shape="rect" id="Node000001" title="Probe the IS31IO7326 on I2C1, write Configuration Register 0x08, verify readback, and flush stale que..." alt="" coords="5,148,166,175"/>
+<area shape="rect" id="Node000002" href="$class_keypad_controller.html#ae27a6c7bd33af4358b98010e67ad6838" title="Reset all tracked pressed and toggle&#45;LED state arrays to false." alt="" coords="215,5,419,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="99,146,147,103,178,79,212,58,223,52,226,57,215,62,181,83,150,107,102,150"/>
+<area shape="rect" id="Node000003" href="$class_console.html#a5ffff56cdfffcc93788f18fa91cc6675" title="Print a red [ERR] log line." alt="" coords="265,72,368,99"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="117,145,213,108,249,98,251,103,215,113,119,150"/>
+<area shape="rect" id="Node000005" href="$class_keypad_controller.html#a915145fffba160d54d98758fb95b3f5b" title="Read one byte from an IS31IO7326 register using I2C repeated START." alt="" coords="215,123,418,149"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="166,150,199,146,200,151,166,155"/>
+<area shape="rect" id="Node000006" href="$class_console.html#a8053fb0fe799768b5c08629ee95bf3da" title="Print a green [OK] log line." alt="" coords="254,173,380,200"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="166,167,239,175,238,181,166,173"/>
+<area shape="rect" id="Node000007" href="$class_console.html#a6820c52464d378b24c732d0764df4421" title="Print a yellow [WARN] log line." alt="" coords="264,224,370,251"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="119,173,215,209,250,220,248,225,213,215,117,178"/>
+<area shape="rect" id="Node000008" href="$class_keypad_controller.html#ac8a19245353dce7eb0e2f03cd015cee9" title="Write one byte to an IS31IO7326 register." alt="" coords="214,275,420,301"/>
+<area shape="poly" id="edge10_Node000001_Node000008" title=" " alt="" coords="102,173,149,216,181,240,215,260,229,267,227,272,212,265,178,245,146,220,98,177"/>
+<area shape="rect" id="Node000004" href="$_console_8cpp.html#a51ac2528c147dab1f7b4641f173267b5" title="Format and print a prefixed log line to DEBUG_SERIAL." alt="" coords="468,173,542,200"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="369,90,396,97,421,108,456,133,485,160,481,164,453,137,419,113,394,103,368,95"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="473,174,467,165,471,155,484,149,505,147,528,149,540,156,537,160,526,154,505,152,486,154,475,159,473,164,478,171"/>
+<area shape="poly" id="edge7_Node000006_Node000004" title=" " alt="" coords="381,184,453,184,453,189,381,189"/>
+<area shape="poly" id="edge9_Node000007_Node000004" title=" " alt="" coords="369,222,419,209,452,200,454,205,421,215,371,228"/>
+</map>

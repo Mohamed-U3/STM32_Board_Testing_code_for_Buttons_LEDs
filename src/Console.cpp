@@ -1,3 +1,8 @@
+/**
+ * @file Console.cpp
+ * @brief Implementation of the ANSI-colored Serial1 logger, I2C bus scanner,
+ *        and non-blocking interactive hardware test CLI.
+ */
 #include "Console.h"
 #include "LedController.h"
 #include "KeypadController.h"
@@ -7,9 +12,15 @@
 #include <stdlib.h>
 #include <string.h>
 
-static char s_cmdBuffer[64];
-static size_t s_cmdLen = 0;
+static char s_cmdBuffer[64];  ///< Line-editing receive buffer for Serial1 CLI
+static size_t s_cmdLen = 0;   ///< Current length of buffered CLI input
 
+/**
+ * @brief Format and print a prefixed log line to `DEBUG_SERIAL`.
+ * @param prefix ANSI-colored tag prefix (e.g., `[INFO] `).
+ * @param format `printf` format string.
+ * @param args   Variadic argument list.
+ */
 static void vprintLog(const char* prefix, const char* format, va_list args) {
   char buffer[160];
   vsnprintf(buffer, sizeof(buffer), format, args);
@@ -141,6 +152,7 @@ void Console::scanI2C() {
   }
 }
 
+/** @brief Print the interactive CLI command help table to `Serial1`. */
 static void printHelp() {
   Console::printlnColor(CLR_CYAN, "Available Console Commands:");
   Console::println("  scan                   - Scan I2C bus for IS31IO7326 & PCA9685PW ICs");
@@ -163,6 +175,7 @@ static void printHelp() {
   Console::println("  clear                  - Clear terminal and reprint banner");
 }
 
+/** @brief Print live status of PCA9685 drivers, IS31IO7326 config, LCD, and modes. */
 static void printStatus() {
   Console::printlnColor(CLR_CYAN, "\r\n--- Data Entry Board Status ---");
   for (size_t i = 0; i < LedController::NUM_DRIVERS; i++) {
@@ -197,6 +210,10 @@ static void printStatus() {
   Console::printlnColor(CLR_CYAN, "-------------------------------\r\n");
 }
 
+/**
+ * @brief Handle `led <ch> <0|1>` and `led <addr> <ch> <0|1>` CLI commands.
+ * @param args Substring following `"led "`.
+ */
 static void handleLedCommand(const char* args) {
   long a = 0, b = 0, c = 0;
   int parsed = sscanf(args, "%li %li %li", &a, &b, &c);
@@ -221,6 +238,10 @@ static void handleLedCommand(const char* args) {
   Console::warn("Usage: 'led <0-47> <0|1>' or 'led <0x40|0x41|0x42> <0-15> <0|1>'");
 }
 
+/**
+ * @brief Handle `btn <1-40> <0|1>` CLI command to test any button's mapped LED.
+ * @param args Substring following `"btn "`.
+ */
 static void handleBtnCommand(const char* args) {
   long btnNum = 0, state = 0;
   if (sscanf(args, "%ld %ld", &btnNum, &state) != 2 ||
@@ -241,6 +262,10 @@ static void handleBtnCommand(const char* args) {
   }
 }
 
+/**
+ * @brief Handle `kp reg`, `kp raw`, and `kp lp` IS31IO7326 diagnostic subcommands.
+ * @param sub Subcommand string following `"kp "`.
+ */
 static void handleKeypadCommand(const char* sub) {
   if (strcmp(sub, "raw") == 0) {
     bool next = !keypadCtrl.isRawDebugEnabled();

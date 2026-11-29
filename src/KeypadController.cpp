@@ -1,3 +1,7 @@
+/**
+ * @file KeypadController.cpp
+ * @brief Implementation of the Lumissil IS31IO7326 8x5 I2C key-scan driver.
+ */
 #include "KeypadController.h"
 #include "Console.h"
 #include "LedController.h"

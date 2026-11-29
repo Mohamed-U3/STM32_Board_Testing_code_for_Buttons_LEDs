@@ -1,0 +1,17 @@
+<map id="KeypadController::onKeyStateChanged" name="KeypadController::onKeyStateChanged">
+<area shape="rect" id="Node000001" title="Emit console log, LCD update, and mapped PCA9685 LED update on a real key edge." alt="" coords="5,73,203,116"/>
+<area shape="rect" id="Node000002" href="$class_led_controller.html#aae0dc0d091a5ced0a6a2c51ec285ed17" title="Map keypad matrix coordinates (row, col) to a PCA9685 LED channel." alt="" coords="268,5,472,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="162,70,250,41,281,33,283,39,251,47,164,75"/>
+<area shape="rect" id="Node000003" href="$class_console.html#a907225ac5bb284affd29b340224cab76" title="printf&#45;style formatted output wrapped in an ANSI color code." alt="" coords="301,56,438,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="203,83,286,75,286,80,204,88"/>
+<area shape="rect" id="Node000004" href="$class_led_controller.html#ac3fa467cc2b98f51b301727b09db7bb8" title="Set a single global channel (0..47) and persist it in saved state." alt="" coords="284,107,456,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="204,101,268,108,268,113,203,107"/>
+<area shape="rect" id="Node000006" href="$class_display_controller.html#aaa6e917815734a490631b6285cbb1a93" title="Display a keypad press/release event and its mapped PCA9685 channel." alt="" coords="251,157,489,184"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="164,114,251,143,283,151,281,156,250,148,162,119"/>
+<area shape="rect" id="Node000005" href="$class_led_controller.html#abede61e903fb8d893bd4a8e66e5576ea" title="Write a raw PWM level to one online driver pin." alt="" coords="542,107,730,133"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="456,117,527,117,527,123,456,123"/>
+<area shape="rect" id="Node000007" href="$class_display_controller.html#a6c48641080681db04191a779164abea0" title="Display two arbitrary 16&#45;character status lines." alt="" coords="537,157,735,184"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="490,168,521,168,521,173,490,173"/>
+<area shape="rect" id="Node000008" href="$class_display_controller.html#ab925f324ebe87fffe52c58a2c34d2fdd" title="Write a space&#45;padded 16&#45;character string to a single LCD row." alt="" coords="783,157,965,184"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="736,168,768,168,768,173,736,173"/>
+</map>

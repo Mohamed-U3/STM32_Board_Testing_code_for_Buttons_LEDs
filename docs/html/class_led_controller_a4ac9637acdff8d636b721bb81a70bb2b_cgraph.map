@@ -1,0 +1,9 @@
+<map id="LedController::setLampTest" name="LedController::setLampTest">
+<area shape="rect" id="Node000001" title="Enable or disable Lamp Test mode (forces all 48 LEDs ON without altering saved states)." alt="" coords="5,31,187,57"/>
+<area shape="rect" id="Node000002" href="$class_led_controller.html#a57466c96f5f5a1301b8fb6ea145a51c1" title="Re&#45;apply _savedChannelLevels across all 48 hardware outputs." alt="" coords="235,5,456,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="187,32,219,29,219,34,187,37"/>
+<area shape="rect" id="Node000004" href="$class_led_controller.html#af14776450e5d728946173a39f11cc9cf" title="Write a raw PWM level to all 48 outputs without altering _savedChannelLevels." alt="" coords="257,56,434,83"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="187,51,242,56,241,61,187,56"/>
+<area shape="rect" id="Node000003" href="$class_led_controller.html#abede61e903fb8d893bd4a8e66e5576ea" title="Write a raw PWM level to one online driver pin." alt="" coords="504,5,692,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="456,16,488,16,488,21,456,21"/>
+</map>

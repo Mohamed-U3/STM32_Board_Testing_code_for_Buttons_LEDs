@@ -1,0 +1,13 @@
+<map id="Console::scanI2C" name="Console::scanI2C">
+<area shape="rect" id="Node000001" title="Scan 7&#45;bit I2C addresses 0x01..0x7E on Wire and identify known board ICs." alt="" coords="541,67,667,93"/>
+<area shape="rect" id="Node000002" href="$class_console.html#aa6208e311aa770eea678e72e6f35024b" title="Parse and dispatch a completed line received from the serial terminal." alt="" coords="317,29,493,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="525,68,479,59,480,54,526,63"/>
+<area shape="rect" id="Node000005" href="$group__app.html#ga4fc01d736fe50cf5b977f755b675f11d" title="Arduino startup entry point." alt="" coords="378,104,432,131"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="526,97,433,115,432,110,525,92"/>
+<area shape="rect" id="Node000003" href="$class_console.html#a7d259586eb61a69c0f8d443e5008940a" title="Non&#45;blocking serial command receiver; call once per loop() iteration." alt="" coords="105,29,269,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="302,45,270,45,270,40,302,40"/>
+<area shape="rect" id="Node000004" href="$group__app.html#gafe461d27b9c48d5921c00d521181f12f" title="Non&#45;blocking Arduino main scheduler loop." alt="" coords="12,29,57,56"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="89,45,57,45,57,40,89,40"/>
+<area shape="poly" id="edge4_Node000004_Node000004" title=" " alt="" coords="61,18,52,11,34,8,18,10,10,15,9,21,13,29,9,31,3,22,6,12,17,5,34,3,54,6,64,13"/>
+<area shape="poly" id="edge6_Node000005_Node000005" title=" " alt="" coords="439,96,439,91,433,87,405,83,383,85,372,90,371,97,380,105,376,109,366,98,368,87,381,80,405,77,435,82,443,88,445,95"/>
+</map>

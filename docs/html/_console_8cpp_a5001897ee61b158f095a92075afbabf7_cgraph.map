@@ -1,0 +1,18 @@
+<map id="handleBtnCommand" name="handleBtnCommand">
+<area shape="rect" id="Node000001" title="Handle btn &lt;1&#45;40&gt; &lt;0|1&gt; CLI command to test any button&#39;s mapped LED." alt="" coords="5,81,145,108"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="38,82,31,73,36,63,51,57,75,55,101,57,115,64,113,68,100,62,75,60,52,62,39,67,37,72,42,79"/>
+<area shape="rect" id="Node000002" href="$class_led_controller.html#aae0dc0d091a5ced0a6a2c51ec285ed17" title="Map keypad matrix coordinates (row, col) to a PCA9685 LED channel." alt="" coords="193,5,397,32"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="103,78,192,41,216,34,217,39,194,47,106,83"/>
+<area shape="rect" id="Node000003" href="$class_led_controller.html#ac3fa467cc2b98f51b301727b09db7bb8" title="Set a single global channel (0..47) and persist it in saved state." alt="" coords="209,56,381,83"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="145,84,193,78,194,84,145,89"/>
+<area shape="rect" id="Node000005" href="$class_console.html#a8053fb0fe799768b5c08629ee95bf3da" title="Print a green [OK] log line." alt="" coords="232,107,358,133"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="145,100,217,108,216,114,145,105"/>
+<area shape="rect" id="Node000007" href="$class_console.html#a6820c52464d378b24c732d0764df4421" title="Print a yellow [WARN] log line." alt="" coords="242,157,348,184"/>
+<area shape="poly" id="edge8_Node000001_Node000007" title=" " alt="" coords="106,106,194,143,228,153,226,158,192,148,103,111"/>
+<area shape="rect" id="Node000004" href="$class_led_controller.html#abede61e903fb8d893bd4a8e66e5576ea" title="Write a raw PWM level to one online driver pin." alt="" coords="445,56,633,83"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="381,67,429,67,429,72,381,72"/>
+<area shape="rect" id="Node000006" href="$_console_8cpp.html#a51ac2528c147dab1f7b4641f173267b5" title="Format and print a prefixed log line to DEBUG_SERIAL." alt="" coords="502,144,576,171"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="359,127,487,147,486,152,358,132"/>
+<area shape="poly" id="edge7_Node000006_Node000006" title=" " alt="" coords="500,146,491,136,495,126,512,120,539,117,571,121,585,129,583,133,569,126,539,123,513,125,499,130,496,135,503,143"/>
+<area shape="poly" id="edge9_Node000007_Node000006" title=" " alt="" coords="348,165,486,158,486,163,348,170"/>
+</map>

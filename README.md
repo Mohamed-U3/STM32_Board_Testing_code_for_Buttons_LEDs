@@ -212,3 +212,16 @@ pio device monitor -p COMx -b 9600
 - **LEDs stay ON when they should be OFF (or vice versa):** Button connectors supply `5PWR`/`5PWRD`. If your LEDs are wired common-anode (sunk by PCA9685 outputs), type `invert` in the serial console to test Active-LOW polarity live; if needed, change `LED_PWM_INVERT_DEFAULT` to `true` in `include/Config.h`.
 - **Keypad presses don't match expected `R`/`C`:** Run `kp raw` in the serial console to inspect raw `PP` and `OD` indices directly from `IS31IO7326` register `0x10`. If rows and columns are swapped on a PCB revision, toggle `IS31IO7326_ROWS_ON_PP` in `include/Config.h`.
 - **I2C devices missing:** Run `scan` on `Serial1` and verify `PB6` (SCL) / `PB7` (SDA) pull-up resistors (`4.7 kΩ`) and IC power rails.
+
+---
+
+## Doxygen API Documentation & Graphs
+
+This repository includes a complete [Doxyfile](Doxyfile) and custom Graphviz architecture diagrams in [docs/architecture.dox](docs/architecture.dox).
+
+- **Open generated HTML docs:** `docs/html/index.html` (see **Related Pages → Architecture & System Diagrams** for the hardware topology, key-to-LED dataflow, LED state machine, and runtime loop graphs, plus interactive SVG call/caller/include/class graphs on every module, class, and file page).
+- **Regenerate docs** (requires Doxygen and Graphviz `dot` on `PATH`):
+
+```powershell
+doxygen Doxyfile
+```

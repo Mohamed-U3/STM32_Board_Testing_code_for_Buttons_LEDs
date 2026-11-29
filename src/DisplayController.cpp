@@ -1,3 +1,7 @@
+/**
+ * @file DisplayController.cpp
+ * @brief Implementation of 16x2 HD44780 parallel LCD rendering helpers.
+ */
 #include "DisplayController.h"
 #include "Console.h"
 #include "LedController.h"

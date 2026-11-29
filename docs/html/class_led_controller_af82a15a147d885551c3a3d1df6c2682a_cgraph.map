@@ -1,0 +1,9 @@
+<map id="LedController::setInvert" name="LedController::setInvert">
+<area shape="rect" id="Node000001" title="Toggle PWM output polarity inversion (Active HIGH vs Active LOW / common&#45;anode)." alt="" coords="5,31,163,57"/>
+<area shape="rect" id="Node000002" href="$class_led_controller.html#a57466c96f5f5a1301b8fb6ea145a51c1" title="Re&#45;apply _savedChannelLevels across all 48 hardware outputs." alt="" coords="211,5,432,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="163,33,195,29,196,35,163,38"/>
+<area shape="rect" id="Node000004" href="$class_led_controller.html#af14776450e5d728946173a39f11cc9cf" title="Write a raw PWM level to all 48 outputs without altering _savedChannelLevels." alt="" coords="233,56,410,83"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="163,50,218,56,218,61,163,55"/>
+<area shape="rect" id="Node000003" href="$class_led_controller.html#abede61e903fb8d893bd4a8e66e5576ea" title="Write a raw PWM level to one online driver pin." alt="" coords="480,5,668,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="432,16,464,16,464,21,432,21"/>
+</map>

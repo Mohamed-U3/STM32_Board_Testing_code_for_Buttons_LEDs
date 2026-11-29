@@ -1,0 +1,22 @@
+<map id="LedController::update" name="LedController::update">
+<area shape="rect" id="Node000001" title="Advance non&#45;blocking POST/feedback blink and 48&#45;channel chase animations." alt="" coords="5,132,151,159"/>
+<area shape="rect" id="Node000002" href="$class_led_controller.html#a57466c96f5f5a1301b8fb6ea145a51c1" title="Re&#45;apply _savedChannelLevels across all 48 hardware outputs." alt="" coords="199,5,420,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="91,129,136,90,166,67,197,48,230,35,232,40,200,53,169,72,140,94,95,133"/>
+<area shape="rect" id="Node000003" href="$class_led_controller.html#abede61e903fb8d893bd4a8e66e5576ea" title="Write a raw PWM level to one online driver pin." alt="" coords="473,49,661,76"/>
+<area shape="poly" id="edge11_Node000001_Node000003" title=" " alt="" coords="104,129,147,109,198,92,264,79,332,69,457,61,458,66,333,75,265,84,199,97,149,114,107,134"/>
+<area shape="rect" id="Node000004" href="$class_display_controller.html#a82d8b9873d2d47c76b92a23da1a7bd8f" title="Display the currently active channel during an LED chase sweep." alt="" coords="200,107,419,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="151,135,184,131,185,136,151,140"/>
+<area shape="rect" id="Node000005" href="$class_display_controller.html#a6c48641080681db04191a779164abea0" title="Display two arbitrary 16&#45;character status lines." alt="" coords="468,113,666,140"/>
+<area shape="poly" id="edge6_Node000001_Node000005" title=" " alt="" coords="151,145,277,147,420,143,455,140,456,145,420,148,277,152,151,151"/>
+<area shape="rect" id="Node000007" href="$class_console.html#a8053fb0fe799768b5c08629ee95bf3da" title="Print a green [OK] log line." alt="" coords="246,208,372,235"/>
+<area shape="poly" id="edge7_Node000001_Node000007" title=" " alt="" coords="116,157,200,187,244,201,243,206,198,192,114,162"/>
+<area shape="rect" id="Node000009" href="$class_led_controller.html#af14776450e5d728946173a39f11cc9cf" title="Write a raw PWM level to all 48 outputs without altering _savedChannelLevels." alt="" coords="221,259,398,285"/>
+<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="93,157,137,201,167,224,200,244,214,251,212,256,197,249,164,229,134,205,90,161"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="392,30,470,44,470,49,391,35"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="420,120,452,121,452,126,420,126"/>
+<area shape="rect" id="Node000006" href="$class_display_controller.html#ab925f324ebe87fffe52c58a2c34d2fdd" title="Write a space&#45;padded 16&#45;character string to a single LCD row." alt="" coords="714,113,896,140"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="667,124,699,124,699,129,667,129"/>
+<area shape="rect" id="Node000008" href="$_console_8cpp.html#a51ac2528c147dab1f7b4641f173267b5" title="Format and print a prefixed log line to DEBUG_SERIAL." alt="" coords="530,208,604,235"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="373,219,514,219,514,224,373,224"/>
+<area shape="poly" id="edge9_Node000008_Node000008" title=" " alt="" coords="527,209,520,199,525,189,541,183,567,181,596,184,611,191,609,196,595,189,567,187,542,189,528,193,525,199,531,206"/>
+</map>

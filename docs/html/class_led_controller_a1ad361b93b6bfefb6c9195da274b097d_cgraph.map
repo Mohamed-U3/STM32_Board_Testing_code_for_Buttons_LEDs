@@ -1,0 +1,5 @@
+<map id="LedController::startBlink" name="LedController::startBlink">
+<area shape="rect" id="Node000001" title="Start a non&#45;blocking full&#45;panel blink sequence; restores saved levels when finished." alt="" coords="5,5,167,32"/>
+<area shape="rect" id="Node000002" href="$class_led_controller.html#af14776450e5d728946173a39f11cc9cf" title="Write a raw PWM level to all 48 outputs without altering _savedChannelLevels." alt="" coords="215,5,391,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="167,16,199,16,199,21,167,21"/>
+</map>

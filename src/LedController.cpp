@@ -1,3 +1,8 @@
+/**
+ * @file LedController.cpp
+ * @brief Implementation of multi-chip PCA9685PW LED control, button-to-LED
+ *        mapping, and non-blocking blink/chase/lamp-test state machines.
+ */
 #include "LedController.h"
 #include "Console.h"
 #include "DisplayController.h"
