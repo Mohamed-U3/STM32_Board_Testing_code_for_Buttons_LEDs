@@ -65,6 +65,9 @@ void LedController::initSingleDriver(size_t index) {
 
   if (found) {
     _drivers[index].begin();
+    // Adafruit_PWMServoDriver::begin() calls Wire.begin(), which resets STM32
+    // I2C1 back to 100 kHz; restore configured Fast Mode clock speed immediately.
+    Wire.setClock(I2C_CLOCK_HZ);
     _drivers[index].setPWMFreq(PCA9685_FREQ_HZ);
     _driverOnline[index] = true;
     Console::success("PCA9685 #%u found at 0x%02X (Global CH %02u-%02u)",

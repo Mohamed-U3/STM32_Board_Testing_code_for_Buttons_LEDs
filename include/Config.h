@@ -27,6 +27,9 @@
 // =============================================================================
 // I2C PERIPHERAL ADDRESSES (I2C1: PB6 SCL / PB7 SDA)
 // =============================================================================
+// Maximum shared bus speed: 400 kHz Fast Mode (STM32F103 I2C1 & IS31IO7326 max)
+#define I2C_CLOCK_HZ                400000UL
+
 // IS31IO7326 7-bit address = 0b10110[AD1][AD0] -> 0x58..0x5B
 #define I2C_ADDR_IS31IO7326         0x58  // AD1=GND, AD0=GND
 #define I2C_ADDR_IS31IO7326_MIN     0x58

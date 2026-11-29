@@ -21,9 +21,11 @@ void setup() {
   // 3. Initialize Parallel 16x2 LCD (PA1-PA7)
   displayCtrl.begin();
 
-  // 4. Initialize I2C Bus (PB6 SCL / PB7 SDA on STM32F103)
+  // 4. Initialize I2C Bus (PB6 SCL / PB7 SDA on STM32F103) at Fast Mode (400 kHz)
   Wire.begin();
-  Console::info("I2C Bus initialized on PB6 (SCL) / PB7 (SDA).");
+  Wire.setClock(I2C_CLOCK_HZ);
+  Console::info("I2C Bus initialized on PB6 (SCL) / PB7 (SDA) @ %lu kHz.",
+                (unsigned long)(I2C_CLOCK_HZ / 1000UL));
   Console::scanI2C();
 
   // 5. Initialize Subsystems (3x PCA9685PW + 1x IS31IO7326)
